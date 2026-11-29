@@ -60,20 +60,21 @@
     "Ecclesiastes 2:1",
     "Proverbs 15:9",
     "Proverbs 3:10",
-    "Proverbs 24:6"
+    "Proverbs 24:6",
+    "Ecclesiastes 5:19"
   ],
   "current": {
-    "date": "2026-11-28",
-    "text": "for by wise guidance you can wage your war, and in abundance of counselors there is victory.",
-    "focus": "Proverbs 24:6",
-    "ref": "Proverbs 24:6",
-    "book": "Proverbs",
+    "date": "2026-11-29",
+    "text": "Everyone also to whom God has given wealth and possessions and power to enjoy them, and to accept his lot and rejoice in his toil—this is the gift of God.",
+    "focus": "Ecclesiastes 5:19",
+    "ref": "Ecclesiastes 5:19",
+    "book": "Ecclesiastes",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2024%3A6&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%205%3A19&version=ESV"
   }
 }
