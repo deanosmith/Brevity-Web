@@ -62,13 +62,14 @@
     "Proverbs 3:10",
     "Proverbs 24:6",
     "Ecclesiastes 5:19",
-    "Proverbs 18:17"
+    "Proverbs 18:17",
+    "Proverbs 27:5"
   ],
   "current": {
-    "date": "2026-11-30",
-    "text": "The one who states his case first seems right, until the other comes and examines him.",
-    "focus": "Proverbs 18:17",
-    "ref": "Proverbs 18:17",
+    "date": "2026-12-01",
+    "text": "Better is open rebuke than hidden love.",
+    "focus": "Proverbs 27:5",
+    "ref": "Proverbs 27:5",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -76,6 +77,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2018%3A17&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2027%3A5&version=ESV"
   }
 }
