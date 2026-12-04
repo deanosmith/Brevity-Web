@@ -65,13 +65,14 @@
     "Proverbs 18:17",
     "Proverbs 27:5",
     "Proverbs 2:21",
-    "Proverbs 22:3"
+    "Proverbs 22:3",
+    "Proverbs 25:2"
   ],
   "current": {
-    "date": "2026-12-03",
-    "text": "The prudent sees danger and hides himself, but the simple go on and suffer for it.",
-    "focus": "Proverbs 22:3",
-    "ref": "Proverbs 22:3",
+    "date": "2026-12-04",
+    "text": "It is the glory of God to conceal things, but the glory of kings is to search things out.",
+    "focus": "Proverbs 25:2",
+    "ref": "Proverbs 25:2",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -79,6 +80,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2022%3A3&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2025%3A2&version=ESV"
   }
 }
