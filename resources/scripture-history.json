@@ -68,13 +68,14 @@
     "Proverbs 22:3",
     "Proverbs 25:2",
     "Proverbs 10:23",
-    "Proverbs 3:22"
+    "Proverbs 3:22",
+    "Proverbs 5:1"
   ],
   "current": {
-    "date": "2026-12-06",
-    "text": "and they will be life for your soul and adornment for your neck.",
-    "focus": "Proverbs 3:22",
-    "ref": "Proverbs 3:22",
+    "date": "2026-12-07",
+    "text": "My son, be attentive to my wisdom; incline your ear to my understanding,",
+    "focus": "Proverbs 5:1",
+    "ref": "Proverbs 5:1",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -82,6 +83,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%203%3A22&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%205%3A1&version=ESV"
   }
 }
