@@ -1,11 +1,11 @@
 {
- "date": "Monday, December 7",
- "iso_date": "2026-12-07",
- "generated_at": "2026-12-07 05:01 CET",
- "generated_iso": "2026-12-07T05:01:10+01:00",
+ "date": "Tuesday, December 8",
+ "iso_date": "2026-12-08",
+ "generated_at": "2026-12-08 05:01 CET",
+ "generated_iso": "2026-12-08T05:01:09+01:00",
  "generated_clock": "5:01 am",
- "year_percent": 93.42465753424658,
- "day_of_year": 341,
+ "year_percent": 93.69863013698631,
+ "day_of_year": 342,
  "days_in_year": 365,
  "weather": {
   "location": "Copenhagen",
@@ -16,13 +16,13 @@
    "location": "Copenhagen"
   },
   "today": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "label": "Today",
-   "high": 8,
-   "low": 4,
-   "rain_chance": 100,
-   "rain_sum_mm": 1.9,
-   "rain_peak_time": "8:00 pm",
+   "high": 7,
+   "low": 1,
+   "rain_chance": 30,
+   "rain_sum_mm": 0.0,
+   "rain_peak_time": "12:00 am",
    "rain_timeline": {
     "points": [
      {
@@ -75,136 +75,136 @@
      },
      {
       "hour": 14,
-      "precip": 4,
+      "precip": 0,
       "label": null,
       "clock": "2:00 pm"
      },
      {
       "hour": 15,
-      "precip": 11,
+      "precip": 0,
       "label": "3 pm",
       "clock": "3:00 pm"
      },
      {
       "hour": 16,
-      "precip": 24,
+      "precip": 0,
       "label": null,
       "clock": "4:00 pm"
      },
      {
       "hour": 17,
-      "precip": 48,
+      "precip": 0,
       "label": null,
       "clock": "5:00 pm"
      },
      {
       "hour": 18,
-      "precip": 77,
+      "precip": 0,
       "label": "6 pm",
       "clock": "6:00 pm"
      },
      {
       "hour": 19,
-      "precip": 98,
+      "precip": 0,
       "label": null,
       "clock": "7:00 pm"
      },
      {
       "hour": 20,
-      "precip": 100,
+      "precip": 0,
       "label": null,
       "clock": "8:00 pm"
      },
      {
       "hour": 21,
-      "precip": 100,
+      "precip": 0,
       "label": "9 pm",
       "clock": "9:00 pm"
      },
      {
       "hour": 22,
-      "precip": 98,
+      "precip": 0,
       "label": null,
       "clock": "10:00 pm"
      },
      {
       "hour": 23,
-      "precip": 71,
+      "precip": 0,
       "label": "11 pm",
       "clock": "11:00 pm"
      }
     ],
-    "max_precip": 100,
-    "peak_time": "8:00 pm",
-    "color": "#40c4ff"
+    "max_precip": 0,
+    "peak_time": null,
+    "color": "#3a719a"
    },
-   "wind_max": 22,
-   "wind_dir": 261,
-   "wind_color": "#bb3687",
-   "uv_max": 0.55,
-   "sunrise": "8:23 am",
+   "wind_max": 27,
+   "wind_dir": 309,
+   "wind_color": "#d5556e",
+   "uv_max": 0.75,
+   "sunrise": "8:24 am",
    "sunset": "3:38 pm",
-   "code": 53,
-   "condition": "Drizzle",
-   "icon": "🌦️",
-   "color": "#4682B4",
+   "code": 3,
+   "condition": "Overcast",
+   "icon": "☁️",
+   "color": "#87CEEB",
    "current": {
-    "temp": 6,
-    "feels_like": 3,
+    "temp": 7,
+    "feels_like": 2,
     "code": 3,
     "condition": "Overcast",
     "icon": "☁️",
     "color": "#87CEEB",
-    "wind": 6,
-    "wind_dir": 267,
+    "wind": 24,
+    "wind_dir": 317,
     "precip": 0
    },
    "morning": {
-    "temp": 5,
-    "feels_like": 2,
+    "temp": 6,
+    "feels_like": 1,
     "precip": 0,
-    "wind": 13,
-    "wind_dir": 260,
-    "wind_color": "#7f0da1",
-    "color": "#87CEEB",
-    "condition": "Overcast",
-    "icon": "☁️",
-    "code": 3
+    "wind": 22,
+    "wind_dir": 329,
+    "wind_color": "#bb3687",
+    "color": "#FFD700",
+    "condition": "Clear Sky",
+    "icon": "☀️",
+    "code": 0
    },
    "afternoon": {
     "temp": 6,
     "feels_like": 2,
-    "precip": 48,
-    "wind": 16,
-    "wind_dir": 261,
-    "wind_color": "#91179b",
-    "color": "#87CEEB",
-    "condition": "Overcast",
-    "icon": "☁️",
-    "code": 3
+    "precip": 0,
+    "wind": 15,
+    "wind_dir": 312,
+    "wind_color": "#8e159c",
+    "color": "#FFD700",
+    "condition": "Clear Sky",
+    "icon": "☀️",
+    "code": 0
    },
    "evening": {
-    "temp": 7,
-    "feels_like": 3,
-    "precip": 100,
-    "wind": 22,
-    "wind_dir": 257,
-    "wind_color": "#bb3687",
-    "color": "#4682B4",
-    "condition": "Light Drizzle",
-    "icon": "🌦️",
-    "code": 51
+    "temp": 2,
+    "feels_like": -1,
+    "precip": 0,
+    "wind": 12,
+    "wind_dir": 287,
+    "wind_color": "#7a09a3",
+    "color": "#FFD700",
+    "condition": "Clear Sky",
+    "icon": "☀️",
+    "code": 0
    },
    "sun_path": {
-    "sunrise": "8:23 am",
+    "sunrise": "8:24 am",
     "sunset": "3:38 pm",
     "sun_x": 20.0,
     "sun_y": 66.0,
     "is_day": false,
-    "daylight": "7h 15m",
-    "rain_peak": "8:00 pm",
+    "daylight": "7h 14m",
+    "rain_peak": "12:00 am",
     "rain_on_arc": false,
-    "rain_x": 230.0,
+    "rain_x": 10.0,
     "rain_y": 58.0,
     "cy": 58,
     "start_x": 20.0,
@@ -221,221 +221,53 @@
    },
    "dials": {
     "rain": {
-     "progress": 1.0,
-     "color": "#40c4ff",
-     "value": "100%",
+     "progress": 0.3,
+     "color": "#3a719a",
+     "value": "30%",
      "label": "Rain"
     },
     "wind": {
-     "progress": 0.44,
-     "color": "#bb3687",
-     "value": "22 km/h",
+     "progress": 0.54,
+     "color": "#d35370",
+     "value": "27 km/h",
      "label": "Wind"
     },
     "uv": {
-     "progress": 0.05,
-     "color": "#66b84d",
-     "value": "0.6",
+     "progress": 0.06818181818181818,
+     "color": "#6fbb4c",
+     "value": "0.8",
      "label": "UV"
     },
     "temp": {
-     "high": 8,
-     "low": 4,
-     "high_color": "#9fcebf",
-     "low_color": "#58c4ff",
-     "high_progress": 0.37142857142857144,
-     "low_progress": 0.2571428571428571,
+     "high": 7,
+     "low": 1,
+     "high_color": "#89ccd3",
+     "low_color": "#50b4ff",
+     "high_progress": 0.34285714285714286,
+     "low_progress": 0.17142857142857143,
      "label": "Temp"
     }
    },
-   "high_color": "#9fcebf",
-   "low_color": "#58c4ff",
-   "rain_color": "#40c4ff"
+   "high_color": "#89ccd3",
+   "low_color": "#50b4ff",
+   "rain_color": "#3a719a"
   },
   "upcoming": [
    {
-    "date": "2026-12-08",
-    "label": "Tomorrow",
-    "high": 8,
-    "low": 2,
-    "rain_chance": 34,
-    "wind_max": 26,
-    "code": 3,
-    "condition": "Overcast",
-    "icon": "☁️",
-    "color": "#87CEEB",
-    "high_color": "#a1cebd",
-    "low_color": "#52b8ff",
-    "rain_color": "#3a769f",
-    "rain_progress": 0.34,
-    "rain_timeline": {
-     "points": [
-      {
-       "hour": 0,
-       "precip": 34,
-       "label": "12 am",
-       "clock": "12:00 am"
-      },
-      {
-       "hour": 1,
-       "precip": 6,
-       "label": null,
-       "clock": "1:00 am"
-      },
-      {
-       "hour": 2,
-       "precip": 0,
-       "label": null,
-       "clock": "2:00 am"
-      },
-      {
-       "hour": 3,
-       "precip": 0,
-       "label": null,
-       "clock": "3:00 am"
-      },
-      {
-       "hour": 4,
-       "precip": 0,
-       "label": null,
-       "clock": "4:00 am"
-      },
-      {
-       "hour": 5,
-       "precip": 0,
-       "label": null,
-       "clock": "5:00 am"
-      },
-      {
-       "hour": 6,
-       "precip": 0,
-       "label": null,
-       "clock": "6:00 am"
-      },
-      {
-       "hour": 7,
-       "precip": 0,
-       "label": null,
-       "clock": "7:00 am"
-      },
-      {
-       "hour": 8,
-       "precip": 0,
-       "label": null,
-       "clock": "8:00 am"
-      },
-      {
-       "hour": 9,
-       "precip": 0,
-       "label": "9 am",
-       "clock": "9:00 am"
-      },
-      {
-       "hour": 10,
-       "precip": 0,
-       "label": null,
-       "clock": "10:00 am"
-      },
-      {
-       "hour": 11,
-       "precip": 0,
-       "label": null,
-       "clock": "11:00 am"
-      },
-      {
-       "hour": 12,
-       "precip": 0,
-       "label": "12 pm",
-       "clock": "12:00 pm"
-      },
-      {
-       "hour": 13,
-       "precip": 0,
-       "label": null,
-       "clock": "1:00 pm"
-      },
-      {
-       "hour": 14,
-       "precip": 0,
-       "label": null,
-       "clock": "2:00 pm"
-      },
-      {
-       "hour": 15,
-       "precip": 0,
-       "label": "3 pm",
-       "clock": "3:00 pm"
-      },
-      {
-       "hour": 16,
-       "precip": 0,
-       "label": null,
-       "clock": "4:00 pm"
-      },
-      {
-       "hour": 17,
-       "precip": 0,
-       "label": null,
-       "clock": "5:00 pm"
-      },
-      {
-       "hour": 18,
-       "precip": 0,
-       "label": "6 pm",
-       "clock": "6:00 pm"
-      },
-      {
-       "hour": 19,
-       "precip": 0,
-       "label": null,
-       "clock": "7:00 pm"
-      },
-      {
-       "hour": 20,
-       "precip": 0,
-       "label": null,
-       "clock": "8:00 pm"
-      },
-      {
-       "hour": 21,
-       "precip": 0,
-       "label": "9 pm",
-       "clock": "9:00 pm"
-      },
-      {
-       "hour": 22,
-       "precip": 0,
-       "label": null,
-       "clock": "10:00 pm"
-      },
-      {
-       "hour": 23,
-       "precip": 0,
-       "label": "11 pm",
-       "clock": "11:00 pm"
-      }
-     ],
-     "max_precip": 34,
-     "peak_time": "12:00 am",
-     "color": "#3a769f"
-    },
-    "rain_peak_time": "12:00 am"
-   },
-   {
     "date": "2026-12-09",
-    "label": "In 2 Days",
-    "high": 6,
-    "low": 2,
-    "rain_chance": 94,
-    "wind_max": 22,
-    "code": 53,
-    "condition": "Drizzle",
-    "icon": "🌦️",
+    "label": "Tomorrow",
+    "high": 5,
+    "low": 1,
+    "rain_chance": 100,
+    "wind_max": 21,
+    "code": 61,
+    "condition": "Light Rain",
+    "icon": "🌧️",
     "color": "#4682B4",
-    "high_color": "#6dcaed",
-    "low_color": "#53baff",
-    "rain_color": "#3fbdf6",
-    "rain_progress": 0.94,
+    "high_color": "#67c9f3",
+    "low_color": "#51b6ff",
+    "rain_color": "#40c4ff",
+    "rain_progress": 1.0,
     "rain_timeline": {
      "points": [
       {
@@ -452,49 +284,49 @@
       },
       {
        "hour": 2,
-       "precip": 5,
+       "precip": 0,
        "label": null,
        "clock": "2:00 am"
       },
       {
        "hour": 3,
-       "precip": 13,
+       "precip": 0,
        "label": null,
        "clock": "3:00 am"
       },
       {
        "hour": 4,
-       "precip": 22,
+       "precip": 2,
        "label": null,
        "clock": "4:00 am"
       },
       {
        "hour": 5,
-       "precip": 34,
+       "precip": 11,
        "label": null,
        "clock": "5:00 am"
       },
       {
        "hour": 6,
-       "precip": 48,
+       "precip": 24,
        "label": null,
        "clock": "6:00 am"
       },
       {
        "hour": 7,
-       "precip": 61,
+       "precip": 39,
        "label": null,
        "clock": "7:00 am"
       },
       {
        "hour": 8,
-       "precip": 72,
+       "precip": 56,
        "label": null,
        "clock": "8:00 am"
       },
       {
        "hour": 9,
-       "precip": 81,
+       "precip": 74,
        "label": "9 am",
        "clock": "9:00 am"
       },
@@ -506,130 +338,298 @@
       },
       {
        "hour": 11,
-       "precip": 92,
+       "precip": 96,
        "label": null,
        "clock": "11:00 am"
       },
       {
        "hour": 12,
-       "precip": 94,
+       "precip": 100,
        "label": "12 pm",
        "clock": "12:00 pm"
       },
       {
        "hour": 13,
-       "precip": 90,
+       "precip": 98,
        "label": null,
        "clock": "1:00 pm"
       },
       {
        "hour": 14,
-       "precip": 77,
+       "precip": 89,
        "label": null,
        "clock": "2:00 pm"
       },
       {
        "hour": 15,
-       "precip": 58,
+       "precip": 74,
        "label": "3 pm",
        "clock": "3:00 pm"
       },
       {
        "hour": 16,
-       "precip": 41,
+       "precip": 57,
        "label": null,
        "clock": "4:00 pm"
       },
       {
        "hour": 17,
-       "precip": 26,
+       "precip": 38,
        "label": null,
        "clock": "5:00 pm"
       },
       {
        "hour": 18,
-       "precip": 13,
+       "precip": 17,
        "label": "6 pm",
        "clock": "6:00 pm"
       },
       {
        "hour": 19,
-       "precip": 4,
+       "precip": 2,
        "label": null,
        "clock": "7:00 pm"
       },
       {
        "hour": 20,
-       "precip": 2,
+       "precip": 0,
        "label": null,
        "clock": "8:00 pm"
       },
       {
        "hour": 21,
-       "precip": 5,
+       "precip": 0,
        "label": "9 pm",
        "clock": "9:00 pm"
       },
       {
        "hour": 22,
-       "precip": 8,
+       "precip": 0,
        "label": null,
        "clock": "10:00 pm"
       },
       {
        "hour": 23,
-       "precip": 9,
+       "precip": 1,
        "label": "11 pm",
        "clock": "11:00 pm"
       }
      ],
-     "max_precip": 94,
+     "max_precip": 100,
      "peak_time": "12:00 pm",
-     "color": "#3fbdf6"
+     "color": "#40c4ff"
     },
     "rain_peak_time": "12:00 pm"
+   },
+   {
+    "date": "2026-12-10",
+    "label": "In 2 Days",
+    "high": 6,
+    "low": 0,
+    "rain_chance": 10,
+    "wind_max": 27,
+    "code": 51,
+    "condition": "Light Drizzle",
+    "icon": "🌦️",
+    "color": "#4682B4",
+    "high_color": "#6fcaeb",
+    "low_color": "#4eb0ff",
+    "rain_color": "#385a7c",
+    "rain_progress": 0.1,
+    "rain_timeline": {
+     "points": [
+      {
+       "hour": 0,
+       "precip": 2,
+       "label": "12 am",
+       "clock": "12:00 am"
+      },
+      {
+       "hour": 1,
+       "precip": 4,
+       "label": null,
+       "clock": "1:00 am"
+      },
+      {
+       "hour": 2,
+       "precip": 6,
+       "label": null,
+       "clock": "2:00 am"
+      },
+      {
+       "hour": 3,
+       "precip": 7,
+       "label": null,
+       "clock": "3:00 am"
+      },
+      {
+       "hour": 4,
+       "precip": 8,
+       "label": null,
+       "clock": "4:00 am"
+      },
+      {
+       "hour": 5,
+       "precip": 7,
+       "label": null,
+       "clock": "5:00 am"
+      },
+      {
+       "hour": 6,
+       "precip": 4,
+       "label": null,
+       "clock": "6:00 am"
+      },
+      {
+       "hour": 7,
+       "precip": 2,
+       "label": null,
+       "clock": "7:00 am"
+      },
+      {
+       "hour": 8,
+       "precip": 1,
+       "label": null,
+       "clock": "8:00 am"
+      },
+      {
+       "hour": 9,
+       "precip": 1,
+       "label": "9 am",
+       "clock": "9:00 am"
+      },
+      {
+       "hour": 10,
+       "precip": 2,
+       "label": null,
+       "clock": "10:00 am"
+      },
+      {
+       "hour": 11,
+       "precip": 3,
+       "label": null,
+       "clock": "11:00 am"
+      },
+      {
+       "hour": 12,
+       "precip": 5,
+       "label": "12 pm",
+       "clock": "12:00 pm"
+      },
+      {
+       "hour": 13,
+       "precip": 6,
+       "label": null,
+       "clock": "1:00 pm"
+      },
+      {
+       "hour": 14,
+       "precip": 8,
+       "label": null,
+       "clock": "2:00 pm"
+      },
+      {
+       "hour": 15,
+       "precip": 9,
+       "label": "3 pm",
+       "clock": "3:00 pm"
+      },
+      {
+       "hour": 16,
+       "precip": 10,
+       "label": null,
+       "clock": "4:00 pm"
+      },
+      {
+       "hour": 17,
+       "precip": 9,
+       "label": null,
+       "clock": "5:00 pm"
+      },
+      {
+       "hour": 18,
+       "precip": 8,
+       "label": "6 pm",
+       "clock": "6:00 pm"
+      },
+      {
+       "hour": 19,
+       "precip": 6,
+       "label": null,
+       "clock": "7:00 pm"
+      },
+      {
+       "hour": 20,
+       "precip": 5,
+       "label": null,
+       "clock": "8:00 pm"
+      },
+      {
+       "hour": 21,
+       "precip": 3,
+       "label": "9 pm",
+       "clock": "9:00 pm"
+      },
+      {
+       "hour": 22,
+       "precip": 2,
+       "label": null,
+       "clock": "10:00 pm"
+      },
+      {
+       "hour": 23,
+       "precip": 1,
+       "label": "11 pm",
+       "clock": "11:00 pm"
+      }
+     ],
+     "max_precip": 10,
+     "peak_time": "4:00 pm",
+     "color": "#385a7c"
+    },
+    "rain_peak_time": "4:00 pm"
    }
   ],
   "morning": {
-   "temp": 5,
-   "feels_like": 2,
+   "temp": 6,
+   "feels_like": 1,
    "precip": 0,
-   "wind": 13,
-   "wind_dir": 260,
-   "wind_color": "#7f0da1",
-   "color": "#87CEEB",
-   "condition": "Overcast",
-   "icon": "☁️",
-   "code": 3
+   "wind": 22,
+   "wind_dir": 329,
+   "wind_color": "#bb3687",
+   "color": "#FFD700",
+   "condition": "Clear Sky",
+   "icon": "☀️",
+   "code": 0
   },
   "afternoon": {
    "temp": 6,
    "feels_like": 2,
-   "precip": 48,
-   "wind": 16,
-   "wind_dir": 261,
-   "wind_color": "#91179b",
-   "color": "#87CEEB",
-   "condition": "Overcast",
-   "icon": "☁️",
-   "code": 3
+   "precip": 0,
+   "wind": 15,
+   "wind_dir": 312,
+   "wind_color": "#8e159c",
+   "color": "#FFD700",
+   "condition": "Clear Sky",
+   "icon": "☀️",
+   "code": 0
   },
   "evening": {
-   "temp": 7,
-   "feels_like": 3,
-   "precip": 100,
-   "wind": 22,
-   "wind_dir": 257,
-   "wind_color": "#bb3687",
-   "color": "#4682B4",
-   "condition": "Light Drizzle",
-   "icon": "🌦️",
-   "code": 51
+   "temp": 2,
+   "feels_like": -1,
+   "precip": 0,
+   "wind": 12,
+   "wind_dir": 287,
+   "wind_color": "#7a09a3",
+   "color": "#FFD700",
+   "condition": "Clear Sky",
+   "icon": "☀️",
+   "code": 0
   },
-  "sunrise": "8:23 am",
+  "sunrise": "8:24 am",
   "sunset": "3:38 pm",
-  "daily_precip": 100,
-  "rain_peak_time": "8:00 pm"
+  "daily_precip": 30,
+  "rain_peak_time": "12:00 am"
  },
  "stocks": {
   "S&P": {
@@ -658,17 +658,17 @@
    "source_name": "Space Exploration Technologies Corp.",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-04",
-   "as_of_label": "Dec 4, 2026",
-   "price": 132.00999450683594,
-   "change": -6.730010986328125,
-   "percent": -4.850807784247726,
+   "as_of": "2026-12-07",
+   "as_of_label": "Dec 7, 2026",
+   "price": 128.1999969482422,
+   "change": -3.80999755859375,
+   "percent": -2.886143259703306,
    "color": "red",
    "arrow": "↓",
-   "percent_7d": -1.1827246608034718,
+   "percent_7d": -7.047564783749921,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -2.876694904931748,
+   "percent_1m": -4.520747099926712,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -678,17 +678,17 @@
    "source_name": "Tesla, Inc.",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-04",
-   "as_of_label": "Dec 4, 2026",
-   "price": 410.6499938964844,
-   "change": -14.110015869140625,
-   "percent": -3.321879542503608,
+   "as_of": "2026-12-07",
+   "as_of_label": "Dec 7, 2026",
+   "price": 368.1199951171875,
+   "change": -42.529998779296875,
+   "percent": -10.356751348209622,
    "color": "red",
    "arrow": "↓",
-   "percent_7d": 2.6624984741210938,
-   "color_7d": "green",
-   "arrow_7d": "↑",
-   "percent_1m": 6.6097228104851995,
+   "percent_7d": -11.024101384476996,
+   "color_7d": "red",
+   "arrow_7d": "↓",
+   "percent_1m": 2.7636630737391137,
    "color_1m": "green",
    "arrow_1m": "↑"
   },
@@ -698,17 +698,17 @@
    "source_name": "NVIDIA Corporation",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-04",
-   "as_of_label": "Dec 4, 2026",
-   "price": 138.80999755859375,
-   "change": -11.760009765625,
-   "percent": -7.810326886882894,
+   "as_of": "2026-12-07",
+   "as_of_label": "Dec 7, 2026",
+   "price": 130.8699951171875,
+   "change": -7.94000244140625,
+   "percent": -5.720050847241502,
    "color": "red",
    "arrow": "↓",
-   "percent_7d": -7.761318033243657,
+   "percent_7d": -14.211738774737768,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -30.640086857602938,
+   "percent_1m": -29.881056823210688,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -718,17 +718,17 @@
    "source_name": "Oklo Inc.",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-04",
-   "as_of_label": "Dec 4, 2026",
-   "price": 19.760000228881836,
-   "change": -2.9599990844726562,
-   "percent": -13.028165378212888,
+   "as_of": "2026-12-07",
+   "as_of_label": "Dec 7, 2026",
+   "price": 18.520000457763672,
+   "change": -1.239999771118164,
+   "percent": -6.275302412728425,
    "color": "red",
    "arrow": "↓",
-   "percent_7d": -5.227818381992068,
+   "percent_7d": -14.417740387632483,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -10.66908011217486,
+   "percent_1m": -21.358806548839222,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -738,17 +738,17 @@
    "source_name": "CleanSpark, Inc.",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-04",
-   "as_of_label": "Dec 4, 2026",
-   "price": 4.96999979019165,
-   "change": -0.6400003433227539,
-   "percent": -11.408205491820969,
+   "as_of": "2026-12-07",
+   "as_of_label": "Dec 7, 2026",
+   "price": 4.730000019073486,
+   "change": -0.23999977111816406,
+   "percent": -4.828969441644772,
    "color": "red",
    "arrow": "↓",
-   "percent_7d": -3.495151492088253,
+   "percent_7d": -7.2548998525077195,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -26.911769841368905,
+   "percent_1m": -23.214283502610527,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -758,150 +758,157 @@
    "source_name": "Silver Spot (USD) · Currency API Reference Rate",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-04",
-   "as_of_label": "Dec 4, 2026",
-   "price": 45.84593764,
-   "change": 1.2747525500000023,
-   "percent": 2.860037370390688,
-   "color": "green",
-   "arrow": "↑",
-   "percent_7d": 4.080293945543341,
+   "as_of": "2026-12-07",
+   "as_of_label": "Dec 7, 2026",
+   "price": 45.80215571,
+   "change": -0.04378193000000152,
+   "percent": -0.09549794868150399,
+   "color": "red",
+   "arrow": "↓",
+   "percent_7d": 3.5154450660686476,
    "color_7d": "green",
    "arrow_7d": "↑",
-   "percent_1m": -9.435824758513178,
+   "percent_1m": -10.8400277988332,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
-  "average_percent": -5.540458883304264
+  "average_percent": -4.483797104008797
  },
  "copenhagen": [
   {
-   "headline": "Happiest yet loneliest country. Denmark ranks top in work, safety and family life, yet nearly half of internationals leave Copenhagen within five years because unwritten social rules are never explained.",
-   "ai_summary": "Happiest yet loneliest country. Denmark ranks top in work, safety and family life, yet nearly half of internationals leave Copenhagen within five years because unwritten social rules are never explained.",
-   "link": "https://cphpost.dk/2026-12-06/opinion/the-happiest-country-and-the-hardest-place-to-belong/",
+   "headline": "Danish opposition slams narrow school rescue plan.",
+   "ai_summary": "Danish opposition slams narrow school rescue plan.",
+   "link": "https://cphpost.dk/2026-12-07/global/german-conservative-leader-threatens-expulsion-over-support-for-afd-candidate/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Trump pardons Billie Holiday. President Donald Trump has posthumously pardoned jazz legend Billie Holiday for her 1947 drug possession conviction.",
-   "ai_summary": "Trump pardons Billie Holiday. President Donald Trump has posthumously pardoned jazz legend Billie Holiday for her 1947 drug possession conviction.",
-   "link": "https://cphpost.dk/2026-12-05/global/trump-pardons-late-billie-holiday-for-drug-conviction/",
+   "headline": "Two women sue Denmark over anonymous sperm donation.",
+   "ai_summary": "Two women sue Denmark over anonymous sperm donation.",
+   "link": "https://cphpost.dk/2026-12-07/global/stonehenge-to-host-weddings-for-the-first-time-in-2027/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Putin skips G20 summit. Vladimir Putin will not attend the G20 summit in Miami; Foreign Minister Sergey Lavrov will represent Russia instead.",
-   "ai_summary": "Putin skips G20 summit. Vladimir Putin will not attend the G20 summit in Miami; Foreign Minister Sergey Lavrov will represent Russia instead.",
-   "link": "https://cphpost.dk/2026-12-05/global/putin-will-not-attend-g20-summit-in-the-us/",
+   "headline": "Danish crew drama “Fjord” scores multiple Golden Globe nods.",
+   "ai_summary": "Danish crew drama “Fjord” scores multiple Golden Globe nods.",
+   "link": "https://cphpost.dk/2026-12-07/global/tesla-and-spacex-end-merger-talks-after-failing-to-agree-on-valuation/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Lagarde offered WEF chair. Outgoing ECB chief Christine Lagarde has been offered the chairmanship of the World Economic Forum.",
-   "ai_summary": "Lagarde offered WEF chair. Outgoing ECB chief Christine Lagarde has been offered the chairmanship of the World Economic Forum.",
-   "link": "https://cphpost.dk/2026-12-05/global/outgoing-ecb-chief-offered-wef-chairmanship/",
+   "headline": "Danish government criticized for targeting only 100 weak schools.",
+   "ai_summary": "Danish government criticized for targeting only 100 weak schools.",
+   "link": "https://cphpost.dk/2026-12-07/news/round-up/opposition-parties-criticize-danish-plan-to-fund-100-struggling-schools/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Danish C25 index breaks record again. The Danish C25 index set a new all-time high for the second straight day, closing at 2045.69.",
-   "ai_summary": "Danish C25 index breaks record again. The Danish C25 index set a new all-time high for the second straight day, closing at 2045.69.",
-   "link": "https://cphpost.dk/2026-12-05/news/round-up/danish-stock-index-hits-record-for-second-straight-day/",
+   "headline": "Denmark to allow weddings inside Stonehenge from 2027.",
+   "ai_summary": "Denmark to allow weddings inside Stonehenge from 2027.",
+   "link": "https://cphpost.dk/2026-12-07/news/round-up/women-sue-danish-government-over-anonymous-sperm-donation-rules/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Copenhagen opens futuristic harbour baths. KAI, a spectacular new swimming complex with ten pools, wellness areas and harbour views on Papirøen, opens to the public.",
-   "ai_summary": "Copenhagen opens futuristic harbour baths. KAI, a spectacular new swimming complex with ten pools, wellness areas and harbour views on Papirøen, opens to the public.",
-   "link": "https://cphpost.dk/2026-12-05/news/round-up/copenhagen-opens-spectacular-new-swimming-complex-with-ten-pools-and-harbour-views/",
+   "headline": "Danish sperm donor rules challenged in landmark court case.",
+   "ai_summary": "Danish sperm donor rules challenged in landmark court case.",
+   "link": "https://cphpost.dk/2026-12-07/news/round-up/drama-with-danes-behind-the-camera-gets-top-globe-nods/",
    "source": "The Copenhagen Post"
   }
  ],
- "south_africa": [],
+ "south_africa": [
+  {
+   "headline": "State capture, fraud allegations haunt IDS in failed Eskom tender bid",
+   "ai_summary": null,
+   "link": "https://www.moneyweb.co.za/news/companies-and-deals/state-capture-fraud-allegations-haunt-ids-in-failed-eskom-tender-bid/",
+   "source": "Moneyweb"
+  }
+ ],
  "scripture": {
-  "text": "My son, be attentive to my wisdom; incline your ear to my understanding,",
-  "focus": "Proverbs 5:1",
-  "ref": "Proverbs 5:1",
-  "book": "Proverbs",
+  "text": "Again I saw all the oppressions that are done under the sun. And behold, the tears of the oppressed, and they had no one to comfort them! On the side of their oppressors there was power, and there was no one to comfort them.",
+  "focus": "Ecclesiastes 4:1",
+  "ref": "Ecclesiastes 4:1",
+  "book": "Ecclesiastes",
   "translation": "Esv",
   "translation_label": "English Standard Version",
   "source": {
    "name": "English Standard Version",
    "url": "https://www.esv.org/"
   },
-  "link": "https://www.biblegateway.com/passage/?search=Proverbs%205%3A1&version=ESV"
+  "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%204%3A1&version=ESV"
  },
  "x_trending": {
   "topics": [
    {
-    "name": "Tesla's FSD Software Masters Tough Drives with Impressive Owner Praise",
-    "headline": "Tesla's FSD Software Masters Tough Drives with Impressive Owner Praise",
+    "name": "El Salvador's Homicide Plunge Sparks Global Crime Debate",
+    "headline": "El Salvador's Homicide Plunge Sparks Global Crime Debate",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Tesla's FSD Software Masters",
-    "post_count": "3K posts",
+    "search_term": "El Salvador's Homicide Plunge",
+    "post_count": "10K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
-    "trending_since": "Now",
-    "link": "https://x.com/search?q=Tesla%27s%20FSD%20Software%20Masters&src=typed_query",
+    "trending_since": null,
+    "link": "https://x.com/search?q=El%20Salvador%27s%20Homicide%20Plunge&src=typed_query",
     "source": "News"
    },
    {
-    "name": "Konstantin Kisin Debates 20 Communists on Soviet Realities",
-    "headline": "Konstantin Kisin Debates 20 Communists on Soviet Realities",
+    "name": "Denmark Democrats Call for Exit from European Human Rights Convention",
+    "headline": "Denmark Democrats Call for Exit from European Human Rights Convention",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Konstantin Kisin Debates 20",
-    "post_count": "15K posts",
-    "category": "Entertainment",
+    "search_term": "Denmark Democrats Call",
+    "post_count": "4.9K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
+    "trending_since": null,
+    "link": "https://x.com/search?q=Denmark%20Democrats%20Call&src=typed_query",
+    "source": "News"
+   },
+   {
+    "name": "Tesla and SpaceX End Merger Talks Over Valuation Dispute",
+    "headline": "Tesla and SpaceX End Merger Talks Over Valuation Dispute",
+    "summary": "",
+    "why": "",
+    "sentiment": null,
+    "accounts": [],
+    "search_term": "Tesla",
+    "post_count": "67K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
+    "trending_since": null,
+    "link": "https://x.com/search?q=Tesla&src=typed_query",
+    "source": "News"
+   },
+   {
+    "name": "Musk Calls USAID 'Bill Gates Slush Fund' in Aid Spending Clash",
+    "headline": "Musk Calls USAID 'Bill Gates Slush Fund' in Aid Spending Clash",
+    "summary": "",
+    "why": "",
+    "sentiment": null,
+    "accounts": [],
+    "search_term": "Bill Gates Slush Fund",
+    "post_count": "850K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
+    "trending_since": null,
+    "link": "https://x.com/search?q=Bill%20Gates%20Slush%20Fund&src=typed_query",
+    "source": "News"
+   },
+   {
+    "name": "Paul Graham and Elon Musk Debate AI Fact-Checking on X",
+    "headline": "Paul Graham and Elon Musk Debate AI Fact-Checking on X",
+    "summary": "",
+    "why": "",
+    "sentiment": null,
+    "accounts": [],
+    "search_term": "Paul Graham",
+    "post_count": "4.9K posts",
+    "category": "Other",
     "category_style": "--kw-bg: #3b545a; --kw-border: #4f6f77; --kw-text: #e0f3f6;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Konstantin%20Kisin%20Debates%2020&src=typed_query",
-    "source": "Entertainment"
-   },
-   {
-    "name": "Hamilton Calls Out Wealth Inequality, Musk Labels Him Hypocrite",
-    "headline": "Hamilton Calls Out Wealth Inequality, Musk Labels Him Hypocrite",
-    "summary": "",
-    "why": "",
-    "sentiment": null,
-    "accounts": [],
-    "search_term": "Hamilton Calls Out Wealth",
-    "post_count": "195K posts",
-    "category": "Sports",
-    "category_style": "--kw-bg: #2f3f5c; --kw-border: #3f567a; --kw-text: #d9e6ff;",
-    "trending_since": null,
-    "link": "https://x.com/search?q=Hamilton%20Calls%20Out%20Wealth&src=typed_query",
-    "source": "Sports"
-   },
-   {
-    "name": "Grok Declares Jesus Christ King of Kings",
-    "headline": "Grok Declares Jesus Christ King of Kings",
-    "summary": "",
-    "why": "",
-    "sentiment": null,
-    "accounts": [],
-    "search_term": "Grok Declares Jesus Christ",
-    "post_count": "40K posts",
-    "category": "News",
-    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
-    "trending_since": null,
-    "link": "https://x.com/search?q=Grok%20Declares%20Jesus%20Christ&src=typed_query",
-    "source": "News"
-   },
-   {
-    "name": "Airstream and Tesla Exchange Messages on Autonomous RV Idea",
-    "headline": "Airstream and Tesla Exchange Messages on Autonomous RV Idea",
-    "summary": "",
-    "why": "",
-    "sentiment": null,
-    "accounts": [],
-    "search_term": "Airstream",
-    "post_count": "11K posts",
-    "category": "News",
-    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
-    "trending_since": null,
-    "link": "https://x.com/search?q=Airstream&src=typed_query",
-    "source": "News"
+    "link": "https://x.com/search?q=Paul%20Graham&src=typed_query",
+    "source": "Other"
    }
   ],
   "source": "X Personalized Trends"

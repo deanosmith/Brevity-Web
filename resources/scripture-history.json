@@ -69,20 +69,21 @@
     "Proverbs 25:2",
     "Proverbs 10:23",
     "Proverbs 3:22",
-    "Proverbs 5:1"
+    "Proverbs 5:1",
+    "Ecclesiastes 4:1"
   ],
   "current": {
-    "date": "2026-12-07",
-    "text": "My son, be attentive to my wisdom; incline your ear to my understanding,",
-    "focus": "Proverbs 5:1",
-    "ref": "Proverbs 5:1",
-    "book": "Proverbs",
+    "date": "2026-12-08",
+    "text": "Again I saw all the oppressions that are done under the sun. And behold, the tears of the oppressed, and they had no one to comfort them! On the side of their oppressors there was power, and there was no one to comfort them.",
+    "focus": "Ecclesiastes 4:1",
+    "ref": "Ecclesiastes 4:1",
+    "book": "Ecclesiastes",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%205%3A1&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%204%3A1&version=ESV"
   }
 }
