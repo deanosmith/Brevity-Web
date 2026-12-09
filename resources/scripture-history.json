@@ -70,20 +70,21 @@
     "Proverbs 10:23",
     "Proverbs 3:22",
     "Proverbs 5:1",
-    "Ecclesiastes 4:1"
+    "Ecclesiastes 4:1",
+    "Proverbs 8:7"
   ],
   "current": {
-    "date": "2026-12-08",
-    "text": "Again I saw all the oppressions that are done under the sun. And behold, the tears of the oppressed, and they had no one to comfort them! On the side of their oppressors there was power, and there was no one to comfort them.",
-    "focus": "Ecclesiastes 4:1",
-    "ref": "Ecclesiastes 4:1",
-    "book": "Ecclesiastes",
+    "date": "2026-12-09",
+    "text": "for my mouth will utter truth; wickedness is an abomination to my lips.",
+    "focus": "Proverbs 8:7",
+    "ref": "Proverbs 8:7",
+    "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%204%3A1&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%208%3A7&version=ESV"
   }
 }
