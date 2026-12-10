@@ -71,20 +71,21 @@
     "Proverbs 3:22",
     "Proverbs 5:1",
     "Ecclesiastes 4:1",
-    "Proverbs 8:7"
+    "Proverbs 8:7",
+    "Ecclesiastes 9:16"
   ],
   "current": {
-    "date": "2026-12-09",
-    "text": "for my mouth will utter truth; wickedness is an abomination to my lips.",
-    "focus": "Proverbs 8:7",
-    "ref": "Proverbs 8:7",
-    "book": "Proverbs",
+    "date": "2026-12-10",
+    "text": "But I say that wisdom is better than might, though the poor man’s wisdom is despised and his words are not heard.",
+    "focus": "Ecclesiastes 9:16",
+    "ref": "Ecclesiastes 9:16",
+    "book": "Ecclesiastes",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%208%3A7&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%209%3A16&version=ESV"
   }
 }
