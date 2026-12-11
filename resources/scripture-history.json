@@ -72,13 +72,14 @@
     "Proverbs 5:1",
     "Ecclesiastes 4:1",
     "Proverbs 8:7",
-    "Ecclesiastes 9:16"
+    "Ecclesiastes 9:16",
+    "Ecclesiastes 10:3"
   ],
   "current": {
-    "date": "2026-12-10",
-    "text": "But I say that wisdom is better than might, though the poor man’s wisdom is despised and his words are not heard.",
-    "focus": "Ecclesiastes 9:16",
-    "ref": "Ecclesiastes 9:16",
+    "date": "2026-12-11",
+    "text": "Even when the fool walks on the road, he lacks sense, and he says to everyone that he is a fool.",
+    "focus": "Ecclesiastes 10:3",
+    "ref": "Ecclesiastes 10:3",
     "book": "Ecclesiastes",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -86,6 +87,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%209%3A16&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%2010%3A3&version=ESV"
   }
 }
