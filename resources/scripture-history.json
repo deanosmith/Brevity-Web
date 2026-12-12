@@ -73,20 +73,21 @@
     "Ecclesiastes 4:1",
     "Proverbs 8:7",
     "Ecclesiastes 9:16",
-    "Ecclesiastes 10:3"
+    "Ecclesiastes 10:3",
+    "Proverbs 18:18"
   ],
   "current": {
-    "date": "2026-12-11",
-    "text": "Even when the fool walks on the road, he lacks sense, and he says to everyone that he is a fool.",
-    "focus": "Ecclesiastes 10:3",
-    "ref": "Ecclesiastes 10:3",
-    "book": "Ecclesiastes",
+    "date": "2026-12-12",
+    "text": "The lot puts an end to quarrels and decides between powerful contenders.",
+    "focus": "Proverbs 18:18",
+    "ref": "Proverbs 18:18",
+    "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%2010%3A3&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2018%3A18&version=ESV"
   }
 }
