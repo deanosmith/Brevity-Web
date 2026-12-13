@@ -74,13 +74,14 @@
     "Proverbs 8:7",
     "Ecclesiastes 9:16",
     "Ecclesiastes 10:3",
-    "Proverbs 18:18"
+    "Proverbs 18:18",
+    "Proverbs 19:14"
   ],
   "current": {
-    "date": "2026-12-12",
-    "text": "The lot puts an end to quarrels and decides between powerful contenders.",
-    "focus": "Proverbs 18:18",
-    "ref": "Proverbs 18:18",
+    "date": "2026-12-13",
+    "text": "House and wealth are inherited from fathers, but a prudent wife is from the Lord.",
+    "focus": "Proverbs 19:14",
+    "ref": "Proverbs 19:14",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -88,6 +89,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2018%3A18&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2019%3A14&version=ESV"
   }
 }
