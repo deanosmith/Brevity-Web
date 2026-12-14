@@ -1,11 +1,11 @@
 {
- "date": "Sunday, December 13",
- "iso_date": "2026-12-13",
- "generated_at": "2026-12-13 05:01 CET",
- "generated_iso": "2026-12-13T05:01:31+01:00",
+ "date": "Monday, December 14",
+ "iso_date": "2026-12-14",
+ "generated_at": "2026-12-14 05:01 CET",
+ "generated_iso": "2026-12-14T05:01:23+01:00",
  "generated_clock": "5:01 am",
- "year_percent": 95.06849315068493,
- "day_of_year": 347,
+ "year_percent": 95.34246575342465,
+ "day_of_year": 348,
  "days_in_year": 365,
  "weather": {
   "location": "Copenhagen",
@@ -16,13 +16,13 @@
    "location": "Copenhagen"
   },
   "today": {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "label": "Today",
-   "high": 1,
+   "high": 3,
    "low": -3,
-   "rain_chance": 0,
-   "rain_sum_mm": 0.0,
-   "rain_peak_time": null,
+   "rain_chance": 100,
+   "rain_sum_mm": 2.0,
+   "rain_peak_time": "11:00 pm",
    "rain_timeline": {
     "points": [
      {
@@ -75,137 +75,137 @@
      },
      {
       "hour": 14,
-      "precip": 0,
+      "precip": 1,
       "label": null,
       "clock": "2:00 pm"
      },
      {
       "hour": 15,
-      "precip": 0,
+      "precip": 4,
       "label": "3 pm",
       "clock": "3:00 pm"
      },
      {
       "hour": 16,
-      "precip": 0,
+      "precip": 10,
       "label": null,
       "clock": "4:00 pm"
      },
      {
       "hour": 17,
-      "precip": 0,
+      "precip": 21,
       "label": null,
       "clock": "5:00 pm"
      },
      {
       "hour": 18,
-      "precip": 0,
+      "precip": 36,
       "label": "6 pm",
       "clock": "6:00 pm"
      },
      {
       "hour": 19,
-      "precip": 0,
+      "precip": 51,
       "label": null,
       "clock": "7:00 pm"
      },
      {
       "hour": 20,
-      "precip": 0,
+      "precip": 67,
       "label": null,
       "clock": "8:00 pm"
      },
      {
       "hour": 21,
-      "precip": 0,
+      "precip": 84,
       "label": "9 pm",
       "clock": "9:00 pm"
      },
      {
       "hour": 22,
-      "precip": 0,
+      "precip": 96,
       "label": null,
       "clock": "10:00 pm"
      },
      {
       "hour": 23,
-      "precip": 0,
+      "precip": 100,
       "label": "11 pm",
       "clock": "11:00 pm"
      }
     ],
-    "max_precip": 0,
-    "peak_time": null,
-    "color": "#374e6e"
+    "max_precip": 100,
+    "peak_time": "11:00 pm",
+    "color": "#40c4ff"
    },
-   "wind_max": 11,
-   "wind_dir": 53,
-   "wind_color": "#7305a5",
-   "uv_max": 0.65,
-   "sunrise": "8:30 am",
+   "wind_max": 13,
+   "wind_dir": 222,
+   "wind_color": "#810ea0",
+   "uv_max": 0.7,
+   "sunrise": "8:31 am",
    "sunset": "3:36 pm",
-   "code": 3,
-   "condition": "Overcast",
-   "icon": "☁️",
-   "color": "#87CEEB",
+   "code": 53,
+   "condition": "Drizzle",
+   "icon": "🌦️",
+   "color": "#4682B4",
    "current": {
     "temp": -2,
-    "feels_like": -5,
-    "code": 1,
-    "condition": "Partly Cloudy",
-    "icon": "⛅️",
+    "feels_like": -6,
+    "code": 3,
+    "condition": "Overcast",
+    "icon": "☁️",
     "color": "#87CEEB",
-    "wind": 2,
-    "wind_dir": 251,
+    "wind": 6,
+    "wind_dir": 286,
     "precip": 0
    },
    "morning": {
-    "temp": 0,
+    "temp": -1,
     "feels_like": -4,
     "precip": 0,
-    "wind": 11,
-    "wind_dir": 114,
-    "wind_color": "#7305a5",
+    "wind": 6,
+    "wind_dir": 264,
+    "wind_color": "#46039b",
     "color": "#87CEEB",
     "condition": "Overcast",
     "icon": "☁️",
     "code": 3
    },
    "afternoon": {
-    "temp": 0,
-    "feels_like": -4,
-    "precip": 0,
-    "wind": 11,
-    "wind_dir": 70,
-    "wind_color": "#7305a5",
+    "temp": 1,
+    "feels_like": -2,
+    "precip": 21,
+    "wind": 7,
+    "wind_dir": 213,
+    "wind_color": "#50029f",
     "color": "#87CEEB",
     "condition": "Overcast",
     "icon": "☁️",
     "code": 3
    },
    "evening": {
-    "temp": -1,
-    "feels_like": -5,
-    "precip": 0,
-    "wind": 9,
-    "wind_dir": 180,
-    "wind_color": "#5d01a3",
-    "color": "#FFD700",
-    "condition": "Clear Sky",
-    "icon": "☀️",
-    "code": 0
+    "temp": 2,
+    "feels_like": -2,
+    "precip": 100,
+    "wind": 13,
+    "wind_dir": 169,
+    "wind_color": "#810ea0",
+    "color": "#87CEEB",
+    "condition": "Overcast",
+    "icon": "☁️",
+    "code": 3
    },
    "sun_path": {
-    "sunrise": "8:30 am",
+    "sunrise": "8:31 am",
     "sunset": "3:36 pm",
     "sun_x": 20.0,
     "sun_y": 66.0,
     "is_day": false,
-    "daylight": "7h 06m",
-    "rain_peak": null,
+    "daylight": "7h 05m",
+    "rain_peak": "11:00 pm",
     "rain_on_arc": false,
-    "rain_x": null,
-    "rain_y": null,
+    "rain_x": 230.0,
+    "rain_y": 58.0,
     "cy": 58,
     "start_x": 20.0,
     "end_x": 220.0,
@@ -221,415 +221,415 @@
    },
    "dials": {
     "rain": {
-     "progress": 0.0,
-     "color": "#374e6e",
-     "value": "0%",
+     "progress": 1.0,
+     "color": "#40c4ff",
+     "value": "100%",
      "label": "Rain"
     },
     "wind": {
-     "progress": 0.22,
-     "color": "#7104a6",
-     "value": "11 km/h",
+     "progress": 0.26,
+     "color": "#7f0da1",
+     "value": "13 km/h",
      "label": "Wind"
     },
     "uv": {
-     "progress": 0.05909090909090909,
-     "color": "#6ab94c",
+     "progress": 0.06363636363636363,
+     "color": "#6dba4c",
      "value": "0.7",
      "label": "UV"
     },
     "temp": {
-     "high": 1,
+     "high": 3,
      "low": -3,
-     "high_color": "#50b4ff",
+     "high_color": "#55beff",
      "low_color": "#459fff",
-     "high_progress": 0.17142857142857143,
+     "high_progress": 0.22857142857142856,
      "low_progress": 0.05714285714285714,
      "label": "Temp"
     }
    },
-   "high_color": "#50b4ff",
+   "high_color": "#55beff",
    "low_color": "#459fff",
-   "rain_color": "#374e6e"
+   "rain_color": "#40c4ff"
   },
   "upcoming": [
    {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "label": "Tomorrow",
-    "high": 4,
-    "low": -1,
-    "rain_chance": 56,
-    "wind_max": 12,
-    "code": 53,
-    "condition": "Drizzle",
-    "icon": "🌦️",
+    "high": 8,
+    "low": 3,
+    "rain_chance": 100,
+    "wind_max": 20,
+    "code": 55,
+    "condition": "Heavy Drizzle",
+    "icon": "🌧️",
     "color": "#4682B4",
-    "high_color": "#57c3ff",
-    "low_color": "#4aa8ff",
-    "rain_color": "#3c90bf",
-    "rain_progress": 0.56,
+    "high_color": "#9acdc3",
+    "low_color": "#55beff",
+    "rain_color": "#40c4ff",
+    "rain_progress": 1.0,
     "rain_timeline": {
      "points": [
       {
        "hour": 0,
-       "precip": 0,
+       "precip": 99,
        "label": "12 am",
        "clock": "12:00 am"
       },
       {
        "hour": 1,
-       "precip": 0,
+       "precip": 98,
        "label": null,
        "clock": "1:00 am"
       },
       {
        "hour": 2,
-       "precip": 0,
+       "precip": 99,
        "label": null,
        "clock": "2:00 am"
       },
       {
        "hour": 3,
-       "precip": 0,
+       "precip": 100,
        "label": null,
        "clock": "3:00 am"
       },
       {
        "hour": 4,
-       "precip": 0,
+       "precip": 98,
        "label": null,
        "clock": "4:00 am"
       },
       {
        "hour": 5,
-       "precip": 1,
+       "precip": 93,
        "label": null,
        "clock": "5:00 am"
       },
       {
        "hour": 6,
-       "precip": 2,
+       "precip": 85,
        "label": null,
        "clock": "6:00 am"
       },
       {
        "hour": 7,
-       "precip": 2,
-       "label": null,
-       "clock": "7:00 am"
-      },
-      {
-       "hour": 8,
-       "precip": 1,
-       "label": null,
-       "clock": "8:00 am"
-      },
-      {
-       "hour": 9,
-       "precip": 1,
-       "label": "9 am",
-       "clock": "9:00 am"
-      },
-      {
-       "hour": 10,
-       "precip": 0,
-       "label": null,
-       "clock": "10:00 am"
-      },
-      {
-       "hour": 11,
-       "precip": 0,
-       "label": null,
-       "clock": "11:00 am"
-      },
-      {
-       "hour": 12,
-       "precip": 1,
-       "label": "12 pm",
-       "clock": "12:00 pm"
-      },
-      {
-       "hour": 13,
-       "precip": 2,
-       "label": null,
-       "clock": "1:00 pm"
-      },
-      {
-       "hour": 14,
-       "precip": 2,
-       "label": null,
-       "clock": "2:00 pm"
-      },
-      {
-       "hour": 15,
-       "precip": 1,
-       "label": "3 pm",
-       "clock": "3:00 pm"
-      },
-      {
-       "hour": 16,
-       "precip": 2,
-       "label": null,
-       "clock": "4:00 pm"
-      },
-      {
-       "hour": 17,
-       "precip": 3,
-       "label": null,
-       "clock": "5:00 pm"
-      },
-      {
-       "hour": 18,
-       "precip": 5,
-       "label": "6 pm",
-       "clock": "6:00 pm"
-      },
-      {
-       "hour": 19,
-       "precip": 10,
-       "label": null,
-       "clock": "7:00 pm"
-      },
-      {
-       "hour": 20,
-       "precip": 20,
-       "label": null,
-       "clock": "8:00 pm"
-      },
-      {
-       "hour": 21,
-       "precip": 33,
-       "label": "9 pm",
-       "clock": "9:00 pm"
-      },
-      {
-       "hour": 22,
-       "precip": 45,
-       "label": null,
-       "clock": "10:00 pm"
-      },
-      {
-       "hour": 23,
-       "precip": 56,
-       "label": "11 pm",
-       "clock": "11:00 pm"
-      }
-     ],
-     "max_precip": 56,
-     "peak_time": "11:00 pm",
-     "color": "#3c90bf"
-    },
-    "rain_peak_time": "11:00 pm"
-   },
-   {
-    "date": "2026-12-15",
-    "label": "In 2 Days",
-    "high": 8,
-    "low": 4,
-    "rain_chance": 78,
-    "wind_max": 21,
-    "code": 53,
-    "condition": "Drizzle",
-    "icon": "🌦️",
-    "color": "#4682B4",
-    "high_color": "#9fcebf",
-    "low_color": "#57c3ff",
-    "rain_color": "#3eaadf",
-    "rain_progress": 0.78,
-    "rain_timeline": {
-     "points": [
-      {
-       "hour": 0,
-       "precip": 67,
-       "label": "12 am",
-       "clock": "12:00 am"
-      },
-      {
-       "hour": 1,
-       "precip": 75,
-       "label": null,
-       "clock": "1:00 am"
-      },
-      {
-       "hour": 2,
-       "precip": 78,
-       "label": null,
-       "clock": "2:00 am"
-      },
-      {
-       "hour": 3,
-       "precip": 78,
-       "label": null,
-       "clock": "3:00 am"
-      },
-      {
-       "hour": 4,
        "precip": 76,
        "label": null,
-       "clock": "4:00 am"
-      },
-      {
-       "hour": 5,
-       "precip": 71,
-       "label": null,
-       "clock": "5:00 am"
-      },
-      {
-       "hour": 6,
-       "precip": 64,
-       "label": null,
-       "clock": "6:00 am"
-      },
-      {
-       "hour": 7,
-       "precip": 57,
-       "label": null,
        "clock": "7:00 am"
       },
       {
        "hour": 8,
-       "precip": 49,
+       "precip": 63,
        "label": null,
        "clock": "8:00 am"
       },
       {
        "hour": 9,
-       "precip": 41,
+       "precip": 49,
        "label": "9 am",
        "clock": "9:00 am"
       },
       {
        "hour": 10,
-       "precip": 35,
+       "precip": 37,
        "label": null,
        "clock": "10:00 am"
       },
       {
        "hour": 11,
-       "precip": 30,
+       "precip": 29,
        "label": null,
        "clock": "11:00 am"
       },
       {
        "hour": 12,
-       "precip": 27,
+       "precip": 24,
        "label": "12 pm",
        "clock": "12:00 pm"
       },
       {
        "hour": 13,
-       "precip": 27,
+       "precip": 20,
        "label": null,
        "clock": "1:00 pm"
       },
       {
        "hour": 14,
-       "precip": 32,
+       "precip": 17,
        "label": null,
        "clock": "2:00 pm"
       },
       {
        "hour": 15,
-       "precip": 41,
+       "precip": 16,
        "label": "3 pm",
        "clock": "3:00 pm"
       },
       {
        "hour": 16,
-       "precip": 47,
+       "precip": 14,
        "label": null,
        "clock": "4:00 pm"
       },
       {
        "hour": 17,
-       "precip": 49,
+       "precip": 12,
        "label": null,
        "clock": "5:00 pm"
       },
       {
        "hour": 18,
-       "precip": 48,
+       "precip": 10,
        "label": "6 pm",
        "clock": "6:00 pm"
       },
       {
        "hour": 19,
-       "precip": 45,
+       "precip": 8,
        "label": null,
        "clock": "7:00 pm"
       },
       {
        "hour": 20,
-       "precip": 37,
+       "precip": 7,
        "label": null,
        "clock": "8:00 pm"
       },
       {
        "hour": 21,
-       "precip": 26,
+       "precip": 7,
        "label": "9 pm",
        "clock": "9:00 pm"
       },
       {
        "hour": 22,
-       "precip": 18,
+       "precip": 8,
        "label": null,
        "clock": "10:00 pm"
       },
       {
        "hour": 23,
-       "precip": 15,
+       "precip": 11,
        "label": "11 pm",
        "clock": "11:00 pm"
       }
      ],
-     "max_precip": 78,
-     "peak_time": "2:00 am",
-     "color": "#3eaadf"
+     "max_precip": 100,
+     "peak_time": "3:00 am",
+     "color": "#40c4ff"
     },
-    "rain_peak_time": "2:00 am"
+    "rain_peak_time": "3:00 am"
+   },
+   {
+    "date": "2026-12-16",
+    "label": "In 2 Days",
+    "high": 8,
+    "low": 7,
+    "rain_chance": 40,
+    "wind_max": 25,
+    "code": 53,
+    "condition": "Drizzle",
+    "icon": "🌦️",
+    "color": "#4682B4",
+    "high_color": "#a5ceb9",
+    "low_color": "#85ccd7",
+    "rain_color": "#3b7da8",
+    "rain_progress": 0.4,
+    "rain_timeline": {
+     "points": [
+      {
+       "hour": 0,
+       "precip": 15,
+       "label": "12 am",
+       "clock": "12:00 am"
+      },
+      {
+       "hour": 1,
+       "precip": 20,
+       "label": null,
+       "clock": "1:00 am"
+      },
+      {
+       "hour": 2,
+       "precip": 25,
+       "label": null,
+       "clock": "2:00 am"
+      },
+      {
+       "hour": 3,
+       "precip": 31,
+       "label": null,
+       "clock": "3:00 am"
+      },
+      {
+       "hour": 4,
+       "precip": 35,
+       "label": null,
+       "clock": "4:00 am"
+      },
+      {
+       "hour": 5,
+       "precip": 38,
+       "label": null,
+       "clock": "5:00 am"
+      },
+      {
+       "hour": 6,
+       "precip": 40,
+       "label": null,
+       "clock": "6:00 am"
+      },
+      {
+       "hour": 7,
+       "precip": 39,
+       "label": null,
+       "clock": "7:00 am"
+      },
+      {
+       "hour": 8,
+       "precip": 33,
+       "label": null,
+       "clock": "8:00 am"
+      },
+      {
+       "hour": 9,
+       "precip": 24,
+       "label": "9 am",
+       "clock": "9:00 am"
+      },
+      {
+       "hour": 10,
+       "precip": 16,
+       "label": null,
+       "clock": "10:00 am"
+      },
+      {
+       "hour": 11,
+       "precip": 10,
+       "label": null,
+       "clock": "11:00 am"
+      },
+      {
+       "hour": 12,
+       "precip": 5,
+       "label": "12 pm",
+       "clock": "12:00 pm"
+      },
+      {
+       "hour": 13,
+       "precip": 2,
+       "label": null,
+       "clock": "1:00 pm"
+      },
+      {
+       "hour": 14,
+       "precip": 0,
+       "label": null,
+       "clock": "2:00 pm"
+      },
+      {
+       "hour": 15,
+       "precip": 0,
+       "label": "3 pm",
+       "clock": "3:00 pm"
+      },
+      {
+       "hour": 16,
+       "precip": 0,
+       "label": null,
+       "clock": "4:00 pm"
+      },
+      {
+       "hour": 17,
+       "precip": 0,
+       "label": null,
+       "clock": "5:00 pm"
+      },
+      {
+       "hour": 18,
+       "precip": 0,
+       "label": "6 pm",
+       "clock": "6:00 pm"
+      },
+      {
+       "hour": 19,
+       "precip": 0,
+       "label": null,
+       "clock": "7:00 pm"
+      },
+      {
+       "hour": 20,
+       "precip": 0,
+       "label": null,
+       "clock": "8:00 pm"
+      },
+      {
+       "hour": 21,
+       "precip": 0,
+       "label": "9 pm",
+       "clock": "9:00 pm"
+      },
+      {
+       "hour": 22,
+       "precip": 0,
+       "label": null,
+       "clock": "10:00 pm"
+      },
+      {
+       "hour": 23,
+       "precip": 1,
+       "label": "11 pm",
+       "clock": "11:00 pm"
+      }
+     ],
+     "max_precip": 40,
+     "peak_time": "6:00 am",
+     "color": "#3b7da8"
+    },
+    "rain_peak_time": "6:00 am"
    }
   ],
   "morning": {
-   "temp": 0,
+   "temp": -1,
    "feels_like": -4,
    "precip": 0,
-   "wind": 11,
-   "wind_dir": 114,
-   "wind_color": "#7305a5",
+   "wind": 6,
+   "wind_dir": 264,
+   "wind_color": "#46039b",
    "color": "#87CEEB",
    "condition": "Overcast",
    "icon": "☁️",
    "code": 3
   },
   "afternoon": {
-   "temp": 0,
-   "feels_like": -4,
-   "precip": 0,
-   "wind": 11,
-   "wind_dir": 70,
-   "wind_color": "#7305a5",
+   "temp": 1,
+   "feels_like": -2,
+   "precip": 21,
+   "wind": 7,
+   "wind_dir": 213,
+   "wind_color": "#50029f",
    "color": "#87CEEB",
    "condition": "Overcast",
    "icon": "☁️",
    "code": 3
   },
   "evening": {
-   "temp": -1,
-   "feels_like": -5,
-   "precip": 0,
-   "wind": 9,
-   "wind_dir": 180,
-   "wind_color": "#5d01a3",
-   "color": "#FFD700",
-   "condition": "Clear Sky",
-   "icon": "☀️",
-   "code": 0
+   "temp": 2,
+   "feels_like": -2,
+   "precip": 100,
+   "wind": 13,
+   "wind_dir": 169,
+   "wind_color": "#810ea0",
+   "color": "#87CEEB",
+   "condition": "Overcast",
+   "icon": "☁️",
+   "code": 3
   },
-  "sunrise": "8:30 am",
+  "sunrise": "8:31 am",
   "sunset": "3:36 pm",
-  "daily_precip": 0,
-  "rain_peak_time": null
+  "daily_precip": 100,
+  "rain_peak_time": "11:00 pm"
  },
  "stocks": {
   "S&P": {
@@ -776,47 +776,47 @@
  },
  "copenhagen": [
   {
-   "headline": "Trump Putin ceasefire: US President Donald Trump announced he has agreed with Vladimir Putin on a 30-day holiday ceasefire in Ukraine starting December 31. (18 words)",
-   "ai_summary": "Trump Putin ceasefire: US President Donald Trump announced he has agreed with Vladimir Putin on a 30-day holiday ceasefire in Ukraine starting December 31. (18 words)",
+   "headline": "Trump Putin Ceasefire: US President Donald Trump announced he has agreed with Vladimir Putin on a holiday ceasefire starting December 31.",
+   "ai_summary": "Trump Putin Ceasefire: US President Donald Trump announced he has agreed with Vladimir Putin on a holiday ceasefire starting December 31.",
    "link": "https://cphpost.dk/2026-12-12/global/trump-agreed-with-putin-on-holiday-ceasefire/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Novo rival diabetes pill: Eli Lilly’s weight-loss drug Foundayo received FDA approval for type 2 diabetes treatment, intensifying competition with Danish Novo Nordisk. (17 words)",
-   "ai_summary": "Novo rival diabetes pill: Eli Lilly’s weight-loss drug Foundayo received FDA approval for type 2 diabetes treatment, intensifying competition with Danish Novo Nordisk. (17 words)",
+   "headline": "Eli Lilly Diabetes Pill: The FDA approved Novo rival Eli Lilly’s weight-loss pill Foundayo for treatment of type 2 diabetes.",
+   "ai_summary": "Eli Lilly Diabetes Pill: The FDA approved Novo rival Eli Lilly’s weight-loss pill Foundayo for treatment of type 2 diabetes.",
    "link": "https://cphpost.dk/2026-12-12/global/novo-rivals-weight-loss-pill-approved-for-diabetes/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Senate funding bill: The US Senate passed a government funding bill with 82-14 votes to avert a partial shutdown just before the deadline. (19 words)",
-   "ai_summary": "Senate funding bill: The US Senate passed a government funding bill with 82-14 votes to avert a partial shutdown just before the deadline. (19 words)",
+   "headline": "Senate Funding Bill: The US Senate passed a government funding bill with 82-14 votes to prevent a partial shutdown.",
+   "ai_summary": "Senate Funding Bill: The US Senate passed a government funding bill with 82-14 votes to prevent a partial shutdown.",
    "link": "https://cphpost.dk/2026-12-12/global/senate-passes-us-government-funding-bill/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "World’s oldest dies: British Ethel Caterham, the world’s oldest person at 117, has died in her nursing home in Surrey, England. (18 words)",
-   "ai_summary": "World’s oldest dies: British Ethel Caterham, the world’s oldest person at 117, has died in her nursing home in Surrey, England. (18 words)",
+   "headline": "Oldest Person Dies: British Ethel Caterham, the world’s oldest person at 117, has died in her English nursing home.",
+   "ai_summary": "Oldest Person Dies: British Ethel Caterham, the world’s oldest person at 117, has died in her English nursing home.",
    "link": "https://cphpost.dk/2026-12-12/global/worlds-oldest-person-dies-at-age-117/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Berlin Polish memorial: A 12-metre glass tower with bullet holes was erected in central Berlin to commemorate millions of Polish victims of World War II. (20 words)",
-   "ai_summary": "Berlin Polish memorial: A 12-metre glass tower with bullet holes was erected in central Berlin to commemorate millions of Polish victims of World War II. (20 words)",
+   "headline": "Polish Victims Tower: A 12-meter glass tower with bullet holes was erected in Berlin to honor Polish WWII victims.",
+   "ai_summary": "Polish Victims Tower: A 12-meter glass tower with bullet holes was erected in Berlin to honor Polish WWII victims.",
    "link": "https://cphpost.dk/2026-12-12/global/12m-glass-tower-for-polish-victims-erected-in-berlin/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "EU Russia visas: EU countries agreed on a new sanctions package against Russia but delayed a tourist visa ban despite strong Danish pressure. (19 words)",
-   "ai_summary": "EU Russia visas: EU countries agreed on a new sanctions package against Russia but delayed a tourist visa ban despite strong Danish pressure. (19 words)",
+   "headline": "EU Russia Sanctions: EU countries delayed a tourist visa ban for Russians in the 22nd sanctions package despite Danish wishes.",
+   "ai_summary": "EU Russia Sanctions: EU countries delayed a tourist visa ban for Russians in the 22nd sanctions package despite Danish wishes.",
    "link": "https://cphpost.dk/2026-12-12/global/eu-countries-delay-tourist-visa-ban-for-russians/",
    "source": "The Copenhagen Post"
   }
  ],
  "south_africa": [],
  "scripture": {
-  "text": "House and wealth are inherited from fathers, but a prudent wife is from the Lord.",
-  "focus": "Proverbs 19:14",
-  "ref": "Proverbs 19:14",
+  "text": "lest he who hears you bring shame upon you, and your ill repute have no end.",
+  "focus": "Proverbs 25:10",
+  "ref": "Proverbs 25:10",
   "book": "Proverbs",
   "translation": "Esv",
   "translation_label": "English Standard Version",
@@ -824,83 +824,83 @@
    "name": "English Standard Version",
    "url": "https://www.esv.org/"
   },
-  "link": "https://www.biblegateway.com/passage/?search=Proverbs%2019%3A14&version=ESV"
+  "link": "https://www.biblegateway.com/passage/?search=Proverbs%2025%3A10&version=ESV"
  },
  "x_trending": {
   "topics": [
    {
-    "name": "Investors Shift from Tesla to SpaceX After Failed Merger Talks",
-    "headline": "Investors Shift from Tesla to SpaceX After Failed Merger Talks",
+    "name": "AI Models Tested on Armed Delivery Robot Scenarios",
+    "headline": "AI Models Tested on Armed Delivery Robot Scenarios",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Investors Shift",
-    "post_count": "15K posts",
+    "search_term": "AI Models Tested",
+    "post_count": "8.9K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Investors%20Shift&src=typed_query",
+    "link": "https://x.com/search?q=AI%20Models%20Tested&src=typed_query",
     "source": "News"
    },
    {
-    "name": "Grok Bot Hits 5 Million Downloads in 100 Days",
-    "headline": "Grok Bot Hits 5 Million Downloads in 100 Days",
+    "name": "Tesla Ramps Up Optimus Robots and Cybercab Rides Amid Steady Progress",
+    "headline": "Tesla Ramps Up Optimus Robots and Cybercab Rides Amid Steady Progress",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Grok Bot Hits 5",
-    "post_count": "3.2K posts",
-    "category": "Other",
-    "category_style": "--kw-bg: #3b545a; --kw-border: #4f6f77; --kw-text: #e0f3f6;",
+    "search_term": "Tesla Ramps Up Optimus",
+    "post_count": "23K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Grok%20Bot%20Hits%205&src=typed_query",
-    "source": "Other"
+    "link": "https://x.com/search?q=Tesla%20Ramps%20Up%20Optimus&src=typed_query",
+    "source": "News"
    },
    {
-    "name": "Robert Pattinson Misses Virile Heroism of The Last Samurai",
-    "headline": "Robert Pattinson Misses Virile Heroism of The Last Samurai",
+    "name": "J.K. Rowling Skips Harry Potter Series Premiere for Family and Red Carpet Avoidance",
+    "headline": "J.K. Rowling Skips Harry Potter Series Premiere for Family and Red Carpet Avoidance",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Robert Pattinson Misses Virile",
-    "post_count": "39K posts",
+    "search_term": "J.K. Rowling Skips Harry",
+    "post_count": "56K posts",
     "category": "Entertainment",
     "category_style": "--kw-bg: #3b545a; --kw-border: #4f6f77; --kw-text: #e0f3f6;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Robert%20Pattinson%20Misses%20Virile&src=typed_query",
+    "link": "https://x.com/search?q=J.K.%20Rowling%20Skips%20Harry&src=typed_query",
     "source": "Entertainment"
    },
    {
-    "name": "Tesla Cybercabs Flood Miami Streets with $5 Driverless Rides",
-    "headline": "Tesla Cybercabs Flood Miami Streets with $5 Driverless Rides",
+    "name": "Tesla FSD Fog Vision Stuns Drivers with Superhuman Clarity",
+    "headline": "Tesla FSD Fog Vision Stuns Drivers with Superhuman Clarity",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Tesla Cybercabs Flood Miami",
-    "post_count": "59K posts",
+    "search_term": "Tesla FSD Fog Vision",
+    "post_count": "37K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Tesla%20Cybercabs%20Flood%20Miami&src=typed_query",
+    "link": "https://x.com/search?q=Tesla%20FSD%20Fog%20Vision&src=typed_query",
     "source": "News"
    },
    {
-    "name": "Tesla's 2026 Holiday Update Brings Santa Mode and FSD V15",
-    "headline": "Tesla's 2026 Holiday Update Brings Santa Mode and FSD V15",
+    "name": "Tesla Cybercabs Hit Miami Streets in Rapid Robotaxi Rollout",
+    "headline": "Tesla Cybercabs Hit Miami Streets in Rapid Robotaxi Rollout",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Tesla's 2026 Holiday Update",
-    "post_count": "5K posts",
+    "search_term": "Tesla Cybercabs Hit Miami",
+    "post_count": "28K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Tesla%27s%202026%20Holiday%20Update&src=typed_query",
+    "link": "https://x.com/search?q=Tesla%20Cybercabs%20Hit%20Miami&src=typed_query",
     "source": "News"
    }
   ],
