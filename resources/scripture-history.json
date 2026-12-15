@@ -76,13 +76,14 @@
     "Ecclesiastes 10:3",
     "Proverbs 18:18",
     "Proverbs 19:14",
-    "Proverbs 25:10"
+    "Proverbs 25:10",
+    "Proverbs 14:24"
   ],
   "current": {
-    "date": "2026-12-14",
-    "text": "lest he who hears you bring shame upon you, and your ill repute have no end.",
-    "focus": "Proverbs 25:10",
-    "ref": "Proverbs 25:10",
+    "date": "2026-12-15",
+    "text": "The crown of the wise is their wealth, but the folly of fools brings folly.",
+    "focus": "Proverbs 14:24",
+    "ref": "Proverbs 14:24",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -90,6 +91,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2025%3A10&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2014%3A24&version=ESV"
   }
 }
