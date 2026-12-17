@@ -78,13 +78,14 @@
     "Proverbs 19:14",
     "Proverbs 25:10",
     "Proverbs 14:24",
-    "Proverbs 6:3"
+    "Proverbs 6:3",
+    "Proverbs 22:25"
   ],
   "current": {
-    "date": "2026-12-16",
-    "text": "then do this, my son, and save yourself, for you have come into the hand of your neighbor: go, hasten, and plead urgently with your neighbor.",
-    "focus": "Proverbs 6:3",
-    "ref": "Proverbs 6:3",
+    "date": "2026-12-17",
+    "text": "lest you learn his ways and entangle yourself in a snare.",
+    "focus": "Proverbs 22:25",
+    "ref": "Proverbs 22:25",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -92,6 +93,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%206%3A3&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2022%3A25&version=ESV"
   }
 }

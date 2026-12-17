@@ -1,11 +1,11 @@
 {
- "date": "Wednesday, December 16",
- "iso_date": "2026-12-16",
- "generated_at": "2026-12-16 00:10 CET",
- "generated_iso": "2026-12-16T00:10:16+01:00",
- "generated_clock": "12:10 am",
- "year_percent": 95.8904109589041,
- "day_of_year": 350,
+ "date": "Thursday, December 17",
+ "iso_date": "2026-12-17",
+ "generated_at": "2026-12-17 05:01 CET",
+ "generated_iso": "2026-12-17T05:01:09+01:00",
+ "generated_clock": "5:01 am",
+ "year_percent": 96.16438356164385,
+ "day_of_year": 351,
  "days_in_year": 365,
  "weather": {
   "location": "Copenhagen",
@@ -16,84 +16,84 @@
    "location": "Copenhagen"
   },
   "today": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "label": "Today",
-   "high": 9,
-   "low": 8,
-   "rain_chance": 49,
-   "rain_sum_mm": 0.5,
-   "rain_peak_time": "6:00 am",
+   "high": 8,
+   "low": 5,
+   "rain_chance": 34,
+   "rain_sum_mm": 1.1,
+   "rain_peak_time": "12:00 pm",
    "rain_timeline": {
     "points": [
      {
       "hour": 6,
-      "precip": 8,
+      "precip": 1,
       "label": "6 am",
       "clock": "6:00 am"
      },
      {
       "hour": 7,
-      "precip": 2,
+      "precip": 0,
       "label": null,
       "clock": "7:00 am"
      },
      {
       "hour": 8,
-      "precip": 0,
+      "precip": 7,
       "label": null,
       "clock": "8:00 am"
      },
      {
       "hour": 9,
-      "precip": 0,
+      "precip": 17,
       "label": "9 am",
       "clock": "9:00 am"
      },
      {
       "hour": 10,
-      "precip": 0,
+      "precip": 25,
       "label": null,
       "clock": "10:00 am"
      },
      {
       "hour": 11,
-      "precip": 0,
+      "precip": 30,
       "label": null,
       "clock": "11:00 am"
      },
      {
       "hour": 12,
-      "precip": 0,
+      "precip": 34,
       "label": "12 pm",
       "clock": "12:00 pm"
      },
      {
       "hour": 13,
-      "precip": 0,
+      "precip": 33,
       "label": null,
       "clock": "1:00 pm"
      },
      {
       "hour": 14,
-      "precip": 0,
+      "precip": 25,
       "label": null,
       "clock": "2:00 pm"
      },
      {
       "hour": 15,
-      "precip": 0,
+      "precip": 13,
       "label": "3 pm",
       "clock": "3:00 pm"
      },
      {
       "hour": 16,
-      "precip": 0,
+      "precip": 4,
       "label": null,
       "clock": "4:00 pm"
      },
      {
       "hour": 17,
-      "precip": 0,
+      "precip": 1,
       "label": null,
       "clock": "5:00 pm"
      },
@@ -134,78 +134,78 @@
       "clock": "11:00 pm"
      }
     ],
-    "max_precip": 8,
-    "peak_time": "6:00 am",
-    "color": "#3b88b5"
+    "max_precip": 34,
+    "peak_time": "12:00 pm",
+    "color": "#3a769f"
    },
-   "wind_max": 24,
-   "wind_dir": 231,
-   "wind_color": "#c3407f",
-   "uv_max": 0.55,
-   "sunrise": "8:33 am",
-   "sunset": "3:36 pm",
-   "code": 51,
-   "condition": "Light Drizzle",
+   "wind_max": 20,
+   "wind_dir": 228,
+   "wind_color": "#b02990",
+   "uv_max": 0.45,
+   "sunrise": "8:34 am",
+   "sunset": "3:37 pm",
+   "code": 53,
+   "condition": "Drizzle",
    "icon": "🌦️",
    "color": "#4682B4",
    "current": {
-    "temp": 8,
-    "feels_like": 5,
+    "temp": 7,
+    "feels_like": 4,
     "code": 3,
     "condition": "Overcast",
     "icon": "☁️",
     "color": "#87CEEB",
-    "wind": 11,
-    "wind_dir": 222,
-    "precip": 38
+    "wind": 17,
+    "wind_dir": 212,
+    "precip": 5
    },
    "morning": {
-    "temp": 8,
-    "feels_like": 5,
-    "precip": 8,
-    "wind": 23,
-    "wind_dir": 234,
-    "wind_color": "#be3a84",
+    "temp": 7,
+    "feels_like": 3,
+    "precip": 30,
+    "wind": 18,
+    "wind_dir": 217,
+    "wind_color": "#a32295",
     "color": "#87CEEB",
     "condition": "Overcast",
     "icon": "☁️",
     "code": 3
    },
    "afternoon": {
-    "temp": 9,
-    "feels_like": 5,
-    "precip": 0,
-    "wind": 24,
-    "wind_dir": 238,
-    "wind_color": "#c3407f",
-    "color": "#87CEEB",
-    "condition": "Overcast",
-    "icon": "☁️",
-    "code": 3
+    "temp": 6,
+    "feels_like": 3,
+    "precip": 34,
+    "wind": 17,
+    "wind_dir": 282,
+    "wind_color": "#991c98",
+    "color": "#FFD700",
+    "condition": "Clear Sky",
+    "icon": "☀️",
+    "code": 0
    },
    "evening": {
-    "temp": 8,
-    "feels_like": 4,
+    "temp": 5,
+    "feels_like": 3,
     "precip": 0,
-    "wind": 23,
-    "wind_dir": 224,
-    "wind_color": "#be3a84",
+    "wind": 8,
+    "wind_dir": 242,
+    "wind_color": "#5a01a2",
     "color": "#87CEEB",
     "condition": "Overcast",
     "icon": "☁️",
     "code": 3
    },
    "sun_path": {
-    "sunrise": "8:33 am",
-    "sunset": "3:36 pm",
+    "sunrise": "8:34 am",
+    "sunset": "3:37 pm",
     "sun_x": 20.0,
     "sun_y": 66.0,
     "is_day": false,
     "daylight": "7h 03m",
-    "rain_peak": "6:00 am",
-    "rain_on_arc": false,
-    "rain_x": 10.0,
-    "rain_y": 58.0,
+    "rain_peak": "12:00 pm",
+    "rain_on_arc": true,
+    "rain_x": 115.9,
+    "rain_y": 14.0,
     "cy": 58,
     "start_x": 20.0,
     "end_x": 220.0,
@@ -221,53 +221,53 @@
    },
    "dials": {
     "rain": {
-     "progress": 0.49,
-     "color": "#3b88b5",
-     "value": "49%",
+     "progress": 0.34,
+     "color": "#3a769f",
+     "value": "34%",
      "label": "Rain"
     },
     "wind": {
-     "progress": 0.48,
-     "color": "#c4417e",
-     "value": "24 km/h",
+     "progress": 0.4,
+     "color": "#b12a90",
+     "value": "20 km/h",
      "label": "Wind"
     },
     "uv": {
-     "progress": 0.05,
-     "color": "#66b84d",
-     "value": "0.6",
+     "progress": 0.04090909090909091,
+     "color": "#61b64e",
+     "value": "0.5",
      "label": "UV"
     },
     "temp": {
-     "high": 9,
-     "low": 8,
-     "high_color": "#b4d0ac",
-     "low_color": "#9fcebf",
-     "high_progress": 0.4,
-     "low_progress": 0.37142857142857144,
+     "high": 8,
+     "low": 5,
+     "high_color": "#9fcebf",
+     "low_color": "#5ec8fb",
+     "high_progress": 0.37142857142857144,
+     "low_progress": 0.2857142857142857,
      "label": "Temp"
     }
    },
-   "high_color": "#b4d0ac",
-   "low_color": "#9fcebf",
-   "rain_color": "#3b88b5"
+   "high_color": "#9fcebf",
+   "low_color": "#5ec8fb",
+   "rain_color": "#3a769f"
   },
   "upcoming": [
    {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "label": "Tomorrow",
-    "high": 8,
-    "low": 5,
-    "rain_chance": 51,
-    "wind_max": 20,
-    "code": 51,
-    "condition": "Light Drizzle",
-    "icon": "🌦️",
-    "color": "#4682B4",
-    "high_color": "#94cdc9",
-    "low_color": "#60c9f9",
-    "rain_color": "#3c8ab8",
-    "rain_progress": 0.51,
+    "high": 6,
+    "low": 4,
+    "rain_chance": 4,
+    "wind_max": 25,
+    "code": 3,
+    "condition": "Overcast",
+    "icon": "☁️",
+    "color": "#87CEEB",
+    "high_color": "#6fcaeb",
+    "low_color": "#57c1ff",
+    "rain_color": "#375374",
+    "rain_progress": 0.04,
     "rain_timeline": {
      "points": [
       {
@@ -278,205 +278,205 @@
       },
       {
        "hour": 1,
-       "precip": 2,
+       "precip": 0,
        "label": null,
        "clock": "1:00 am"
       },
       {
        "hour": 2,
-       "precip": 10,
+       "precip": 0,
        "label": null,
        "clock": "2:00 am"
       },
       {
        "hour": 3,
-       "precip": 20,
+       "precip": 0,
        "label": null,
        "clock": "3:00 am"
       },
       {
        "hour": 4,
-       "precip": 27,
+       "precip": 0,
        "label": null,
        "clock": "4:00 am"
       },
       {
        "hour": 5,
-       "precip": 29,
+       "precip": 0,
        "label": null,
        "clock": "5:00 am"
       },
       {
        "hour": 6,
-       "precip": 27,
+       "precip": 0,
        "label": null,
        "clock": "6:00 am"
       },
       {
        "hour": 7,
-       "precip": 25,
+       "precip": 0,
        "label": null,
        "clock": "7:00 am"
       },
       {
        "hour": 8,
-       "precip": 21,
+       "precip": 0,
        "label": null,
        "clock": "8:00 am"
       },
       {
        "hour": 9,
-       "precip": 15,
+       "precip": 0,
        "label": "9 am",
        "clock": "9:00 am"
       },
       {
        "hour": 10,
-       "precip": 12,
+       "precip": 0,
        "label": null,
        "clock": "10:00 am"
       },
       {
        "hour": 11,
-       "precip": 13,
+       "precip": 1,
        "label": null,
        "clock": "11:00 am"
       },
       {
        "hour": 12,
-       "precip": 15,
+       "precip": 2,
        "label": "12 pm",
        "clock": "12:00 pm"
       },
       {
        "hour": 13,
-       "precip": 18,
+       "precip": 2,
        "label": null,
        "clock": "1:00 pm"
       },
       {
        "hour": 14,
-       "precip": 19,
+       "precip": 2,
        "label": null,
        "clock": "2:00 pm"
       },
       {
        "hour": 15,
-       "precip": 20,
+       "precip": 1,
        "label": "3 pm",
        "clock": "3:00 pm"
       },
       {
        "hour": 16,
-       "precip": 22,
+       "precip": 0,
        "label": null,
        "clock": "4:00 pm"
       },
       {
        "hour": 17,
-       "precip": 24,
+       "precip": 0,
        "label": null,
        "clock": "5:00 pm"
       },
       {
        "hour": 18,
-       "precip": 27,
+       "precip": 0,
        "label": "6 pm",
        "clock": "6:00 pm"
       },
       {
        "hour": 19,
-       "precip": 31,
+       "precip": 0,
        "label": null,
        "clock": "7:00 pm"
       },
       {
        "hour": 20,
-       "precip": 38,
+       "precip": 1,
        "label": null,
        "clock": "8:00 pm"
       },
       {
        "hour": 21,
-       "precip": 47,
+       "precip": 3,
        "label": "9 pm",
        "clock": "9:00 pm"
       },
       {
        "hour": 22,
-       "precip": 51,
+       "precip": 4,
        "label": null,
        "clock": "10:00 pm"
       },
       {
        "hour": 23,
-       "precip": 49,
+       "precip": 4,
        "label": "11 pm",
        "clock": "11:00 pm"
       }
      ],
-     "max_precip": 51,
+     "max_precip": 4,
      "peak_time": "10:00 pm",
-     "color": "#3c8ab8"
+     "color": "#375374"
     },
     "rain_peak_time": "10:00 pm"
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "label": "In 2 Days",
     "high": 6,
-    "low": 2,
-    "rain_chance": 42,
-    "wind_max": 23,
-    "code": 3,
-    "condition": "Overcast",
-    "icon": "☁️",
-    "color": "#87CEEB",
-    "high_color": "#6bc9ef",
-    "low_color": "#53b9ff",
-    "rain_color": "#3b80ab",
-    "rain_progress": 0.42,
+    "low": 4,
+    "rain_chance": 34,
+    "wind_max": 22,
+    "code": 81,
+    "condition": "Showers",
+    "icon": "🌦️",
+    "color": "#4682B4",
+    "high_color": "#69c9f1",
+    "low_color": "#58c5ff",
+    "rain_color": "#3a769f",
+    "rain_progress": 0.34,
     "rain_timeline": {
      "points": [
       {
        "hour": 0,
-       "precip": 42,
+       "precip": 3,
        "label": "12 am",
        "clock": "12:00 am"
       },
       {
        "hour": 1,
-       "precip": 35,
+       "precip": 2,
        "label": null,
        "clock": "1:00 am"
       },
       {
        "hour": 2,
-       "precip": 27,
+       "precip": 2,
        "label": null,
        "clock": "2:00 am"
       },
       {
        "hour": 3,
-       "precip": 19,
+       "precip": 2,
        "label": null,
        "clock": "3:00 am"
       },
       {
        "hour": 4,
-       "precip": 12,
+       "precip": 2,
        "label": null,
        "clock": "4:00 am"
       },
       {
        "hour": 5,
-       "precip": 8,
+       "precip": 3,
        "label": null,
        "clock": "5:00 am"
       },
       {
        "hour": 6,
-       "precip": 6,
+       "precip": 3,
        "label": null,
        "clock": "6:00 am"
       },
@@ -488,25 +488,25 @@
       },
       {
        "hour": 8,
-       "precip": 3,
+       "precip": 5,
        "label": null,
        "clock": "8:00 am"
       },
       {
        "hour": 9,
-       "precip": 2,
+       "precip": 6,
        "label": "9 am",
        "clock": "9:00 am"
       },
       {
        "hour": 10,
-       "precip": 2,
+       "precip": 6,
        "label": null,
        "clock": "10:00 am"
       },
       {
        "hour": 11,
-       "precip": 2,
+       "precip": 4,
        "label": null,
        "clock": "11:00 am"
       },
@@ -518,118 +518,118 @@
       },
       {
        "hour": 13,
-       "precip": 2,
+       "precip": 0,
        "label": null,
        "clock": "1:00 pm"
       },
       {
        "hour": 14,
-       "precip": 2,
+       "precip": 0,
        "label": null,
        "clock": "2:00 pm"
       },
       {
        "hour": 15,
-       "precip": 3,
+       "precip": 1,
        "label": "3 pm",
        "clock": "3:00 pm"
       },
       {
        "hour": 16,
-       "precip": 4,
+       "precip": 2,
        "label": null,
        "clock": "4:00 pm"
       },
       {
        "hour": 17,
-       "precip": 6,
+       "precip": 2,
        "label": null,
        "clock": "5:00 pm"
       },
       {
        "hour": 18,
-       "precip": 7,
+       "precip": 2,
        "label": "6 pm",
        "clock": "6:00 pm"
       },
       {
        "hour": 19,
-       "precip": 8,
+       "precip": 4,
        "label": null,
        "clock": "7:00 pm"
       },
       {
        "hour": 20,
-       "precip": 6,
+       "precip": 10,
        "label": null,
        "clock": "8:00 pm"
       },
       {
        "hour": 21,
-       "precip": 3,
+       "precip": 19,
        "label": "9 pm",
        "clock": "9:00 pm"
       },
       {
        "hour": 22,
-       "precip": 2,
+       "precip": 27,
        "label": null,
        "clock": "10:00 pm"
       },
       {
        "hour": 23,
-       "precip": 4,
+       "precip": 34,
        "label": "11 pm",
        "clock": "11:00 pm"
       }
      ],
-     "max_precip": 42,
-     "peak_time": "12:00 am",
-     "color": "#3b80ab"
+     "max_precip": 34,
+     "peak_time": "11:00 pm",
+     "color": "#3a769f"
     },
-    "rain_peak_time": "12:00 am"
+    "rain_peak_time": "11:00 pm"
    }
   ],
   "morning": {
-   "temp": 8,
-   "feels_like": 5,
-   "precip": 8,
-   "wind": 23,
-   "wind_dir": 234,
-   "wind_color": "#be3a84",
+   "temp": 7,
+   "feels_like": 3,
+   "precip": 30,
+   "wind": 18,
+   "wind_dir": 217,
+   "wind_color": "#a32295",
    "color": "#87CEEB",
    "condition": "Overcast",
    "icon": "☁️",
    "code": 3
   },
   "afternoon": {
-   "temp": 9,
-   "feels_like": 5,
-   "precip": 0,
-   "wind": 24,
-   "wind_dir": 238,
-   "wind_color": "#c3407f",
-   "color": "#87CEEB",
-   "condition": "Overcast",
-   "icon": "☁️",
-   "code": 3
+   "temp": 6,
+   "feels_like": 3,
+   "precip": 34,
+   "wind": 17,
+   "wind_dir": 282,
+   "wind_color": "#991c98",
+   "color": "#FFD700",
+   "condition": "Clear Sky",
+   "icon": "☀️",
+   "code": 0
   },
   "evening": {
-   "temp": 8,
-   "feels_like": 4,
+   "temp": 5,
+   "feels_like": 3,
    "precip": 0,
-   "wind": 23,
-   "wind_dir": 224,
-   "wind_color": "#be3a84",
+   "wind": 8,
+   "wind_dir": 242,
+   "wind_color": "#5a01a2",
    "color": "#87CEEB",
    "condition": "Overcast",
    "icon": "☁️",
    "code": 3
   },
-  "sunrise": "8:33 am",
-  "sunset": "3:36 pm",
-  "daily_precip": 49,
-  "rain_peak_time": "6:00 am"
+  "sunrise": "8:34 am",
+  "sunset": "3:37 pm",
+  "daily_precip": 34,
+  "rain_peak_time": "12:00 pm"
  },
  "stocks": {
   "S&P": {
@@ -638,17 +638,17 @@
    "source_name": "Vanguard S&P 500 UCITS ETF",
    "currency": "EUR",
    "currency_symbol": "€",
-   "as_of": "2026-12-14",
-   "as_of_label": "Dec 14, 2026",
-   "price": 124.86199951171875,
-   "change": -0.430999755859375,
-   "percent": -0.3439934859719685,
+   "as_of": "2026-12-15",
+   "as_of_label": "Dec 15, 2026",
+   "price": 122.7770004272461,
+   "change": -2.0849990844726562,
+   "percent": -1.6698427805306542,
    "color": "red",
    "arrow": "↓",
-   "percent_7d": -0.9118267934747005,
+   "percent_7d": -2.463494784951962,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -3.52559662541734,
+   "percent_1m": -5.136567485227831,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -658,17 +658,17 @@
    "source_name": "Space Exploration Technologies Corp.",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-15",
-   "as_of_label": "Dec 15, 2026",
-   "price": 149.25,
-   "change": 2.3000030517578125,
-   "percent": 1.565160326316921,
-   "color": "green",
-   "arrow": "↑",
-   "percent_7d": 10.449193078496998,
+   "as_of": "2026-12-16",
+   "as_of_label": "Dec 16, 2026",
+   "price": 147.2100067138672,
+   "change": -2.0399932861328125,
+   "percent": -1.3668296724507958,
+   "color": "red",
+   "arrow": "↓",
+   "percent_7d": 6.689383441172213,
    "color_7d": "green",
    "arrow_7d": "↑",
-   "percent_1m": 7.28919512986753,
+   "percent_1m": 7.170942093584499,
    "color_1m": "green",
    "arrow_1m": "↑"
   },
@@ -678,17 +678,17 @@
    "source_name": "Tesla, Inc.",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-15",
-   "as_of_label": "Dec 15, 2026",
-   "price": 366.17999267578125,
-   "change": 3.6099853515625,
-   "percent": 0.9956657414120758,
-   "color": "green",
-   "arrow": "↑",
-   "percent_7d": 0.4058076279717401,
+   "as_of": "2026-12-16",
+   "as_of_label": "Dec 16, 2026",
+   "price": 363.55999755859375,
+   "change": -2.6199951171875,
+   "percent": -0.7154937925588045,
+   "color": "red",
+   "arrow": "↓",
+   "percent_7d": 4.1659529547324325,
    "color_7d": "green",
    "arrow_7d": "↑",
-   "percent_1m": -6.1606295089228835,
+   "percent_1m": -4.260808208741718,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -698,17 +698,17 @@
    "source_name": "NVIDIA Corporation",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-15",
-   "as_of_label": "Dec 15, 2026",
-   "price": 119.22000122070312,
-   "change": -4.400001525878906,
-   "percent": -3.559295767772147,
-   "color": "red",
-   "arrow": "↓",
-   "percent_7d": -8.193438579731755,
+   "as_of": "2026-12-16",
+   "as_of_label": "Dec 16, 2026",
+   "price": 123.27999877929688,
+   "change": 4.05999755859375,
+   "percent": 3.405466798375365,
+   "color": "green",
+   "arrow": "↑",
+   "percent_7d": -7.18265925225734,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -26.791527938340437,
+   "percent_1m": -21.045216305111676,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -718,17 +718,17 @@
    "source_name": "Oklo Inc.",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-15",
-   "as_of_label": "Dec 15, 2026",
-   "price": 18.229999542236328,
-   "change": -0.18000030517578125,
-   "percent": -0.9777311606066301,
-   "color": "red",
-   "arrow": "↓",
-   "percent_7d": -4.454928641868801,
+   "as_of": "2026-12-16",
+   "as_of_label": "Dec 16, 2026",
+   "price": 18.600000381469727,
+   "change": 0.37000083923339844,
+   "percent": 2.0296261575660433,
+   "color": "green",
+   "arrow": "↑",
+   "percent_7d": -5.583758065325043,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -23.78762757487081,
+   "percent_1m": -19.235780169753195,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -738,17 +738,17 @@
    "source_name": "CleanSpark, Inc.",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-15",
-   "as_of_label": "Dec 15, 2026",
-   "price": 4.349999904632568,
-   "change": 0.09999990463256836,
-   "percent": 2.3529389325310204,
+   "as_of": "2026-12-16",
+   "as_of_label": "Dec 16, 2026",
+   "price": 4.460000038146973,
+   "change": 0.1100001335144043,
+   "percent": 2.528738756919483,
    "color": "green",
    "arrow": "↑",
-   "percent_7d": -7.93650809669511,
+   "percent_7d": -16.322699775090314,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -34.58646853760356,
+   "percent_1m": -29.206350744145993,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
@@ -758,65 +758,65 @@
    "source_name": "Silver Spot (USD) · Currency API Reference Rate",
    "currency": "USD",
    "currency_symbol": "$",
-   "as_of": "2026-12-14",
-   "as_of_label": "Dec 14, 2026",
-   "price": 43.04762534,
-   "change": -0.2876971699999942,
-   "percent": -0.663886071076558,
+   "as_of": "2026-12-16",
+   "as_of_label": "Dec 16, 2026",
+   "price": 42.0628346,
+   "change": -0.9956481799999963,
+   "percent": -2.312315984488101,
    "color": "red",
    "arrow": "↓",
-   "percent_7d": -6.013975384566015,
+   "percent_7d": -7.108557216347214,
    "color_7d": "red",
    "arrow_7d": "↓",
-   "percent_1m": -13.9587835652941,
+   "percent_1m": -11.161994844068417,
    "color_1m": "red",
    "arrow_1m": "↓"
   },
-  "average_percent": -0.09016306930961233
+  "average_percent": 0.2713356404046479
  },
  "copenhagen": [
   {
-   "headline": "EU court Fehmarn Belt: The EU’s top court overturned the European Commission’s decision classifying Denmark’s funding of the Fehmarn Belt tunnel as illegal state aid.",
-   "ai_summary": "EU court Fehmarn Belt: The EU’s top court overturned the European Commission’s decision classifying Denmark’s funding of the Fehmarn Belt tunnel as illegal state aid.",
-   "link": "https://cphpost.dk/2026-12-15/global/eu-court-overturns-state-aid-decision-on-fehmarn-belt-tunnel-funding/",
+   "headline": "Xi Jinping G20 Speech. Chinese President Xi Jinping called for deeper global energy cooperation to build a clean and sustainable world together at the Miami summit.",
+   "ai_summary": "Xi Jinping G20 Speech. Chinese President Xi Jinping called for deeper global energy cooperation to build a clean and sustainable world together at the Miami summit.",
+   "link": "https://cphpost.dk/2026-12-16/global/full-text-remarks-by-chinese-president-xi-jinping-at-session-ii-of-the-g20-summit/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Russia Ukraine prisoner swap: Russia and Ukraine began their largest prisoner exchange since 2022, with over 3,000 detainees expected to return home this week.",
-   "ai_summary": "Russia Ukraine prisoner swap: Russia and Ukraine began their largest prisoner exchange since 2022, with over 3,000 detainees expected to return home this week.",
-   "link": "https://cphpost.dk/2026-12-15/global/russia-and-ukraine-begin-prisoner-exchange-expected-to-bring-more-than-3000-home/",
+   "headline": "Russia Ukraine POW Swap. Over 2,000 prisoners of war returned home after Russia and Ukraine completed their largest exchange in months.",
+   "ai_summary": "Russia Ukraine POW Swap. Over 2,000 prisoners of war returned home after Russia and Ukraine completed their largest exchange in months.",
+   "link": "https://cphpost.dk/2026-12-16/global/over-1000-russian-and-ukrainian-pows-heading-home/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "France fines Meta: France fined Meta €275 million for abusing its dominant position in online advertising by restricting competitors’ access to platform data.",
-   "ai_summary": "France fines Meta: France fined Meta €275 million for abusing its dominant position in online advertising by restricting competitors’ access to platform data.",
-   "link": "https://cphpost.dk/2026-12-15/global/france-fines-meta-millions-for-abusing-its-dominance-in-online-advertising/",
+   "headline": "Greenland Rejects Trump Claim. Greenland’s leader sharply rebuked Donald Trump, stating the island can never be owned or taken over by the United States.",
+   "ai_summary": "Greenland Rejects Trump Claim. Greenland’s leader sharply rebuked Donald Trump, stating the island can never be owned or taken over by the United States.",
+   "link": "https://cphpost.dk/2026-12-16/news/round-up/greenlands-leader-rebukes-trump-over-claim-that-us-owns-island-forever/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Denmark deportation ruling: The European Court of Human Rights ruled Denmark violated a Somali man’s right to private life by deporting him despite him being born and raised in the country.",
-   "ai_summary": "Denmark deportation ruling: The European Court of Human Rights ruled Denmark violated a Somali man’s right to private life by deporting him despite him being born and raised in the country.",
-   "link": "https://cphpost.dk/2026-12-15/news/round-up/denmark-violated-the-rights-of-an-international-by-deporting-him-european-court-rules/",
+   "headline": "Copenhagen Esbjerg Train Chaos. A faulty railway switch in Kolding severely disrupted all direct trains between Copenhagen and Esbjerg on Wednesday.",
+   "ai_summary": "Copenhagen Esbjerg Train Chaos. A faulty railway switch in Kolding severely disrupted all direct trains between Copenhagen and Esbjerg on Wednesday.",
+   "link": "https://cphpost.dk/2026-12-16/news/round-up/switch-fault-disrupts-trains-between-copenhagen-and-esbjerg/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Denmark public consumption: Denmark expects public consumption to surge 5.8 percent in 2027, the largest annual increase in nearly 50 years.",
-   "ai_summary": "Denmark public consumption: Denmark expects public consumption to surge 5.8 percent in 2027, the largest annual increase in nearly 50 years.",
-   "link": "https://cphpost.dk/2026-12-15/news/round-up/denmark-expects-biggest-increase-in-public-consumption-in-nearly-50-years/",
+   "headline": "North Jutland Ice Ban. Police in North Jutland banned walking on all ice until 2027 despite unusually mild December temperatures.",
+   "ai_summary": "North Jutland Ice Ban. Police in North Jutland banned walking on all ice until 2027 despite unusually mild December temperatures.",
+   "link": "https://cphpost.dk/2026-12-16/news/round-up/north-jutland-bans-walking-on-ice-despite-mild-december-weather/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Property valuation criticism: Denmark’s property valuation system is so complex that even officials administering it do not fully understand how values are calculated, the Ombudsman warned.",
-   "ai_summary": "Property valuation criticism: Denmark’s property valuation system is so complex that even officials administering it do not fully understand how values are calculated, the Ombudsman warned.",
-   "link": "https://cphpost.dk/2026-12-15/news/round-up/denmarks-property-valuation-system-is-too-complex-to-understand-ombudsman-warns/",
+   "headline": "Copenhagen deploys Birds. Copenhagen installed 300 birdhouses in cemeteries to recruit great tits that eat toxic oak processionary caterpillars.",
+   "ai_summary": "Copenhagen deploys Birds. Copenhagen installed 300 birdhouses in cemeteries to recruit great tits that eat toxic oak processionary caterpillars.",
+   "link": "https://cphpost.dk/2026-12-16/news/round-up/copenhagen-recruits-hungry-birds-to-fight-toxic-caterpillars/",
    "source": "The Copenhagen Post"
   }
  ],
  "south_africa": [],
  "scripture": {
-  "text": "then do this, my son, and save yourself, for you have come into the hand of your neighbor: go, hasten, and plead urgently with your neighbor.",
-  "focus": "Proverbs 6:3",
-  "ref": "Proverbs 6:3",
+  "text": "lest you learn his ways and entangle yourself in a snare.",
+  "focus": "Proverbs 22:25",
+  "ref": "Proverbs 22:25",
   "book": "Proverbs",
   "translation": "Esv",
   "translation_label": "English Standard Version",
@@ -824,10 +824,40 @@
    "name": "English Standard Version",
    "url": "https://www.esv.org/"
   },
-  "link": "https://www.biblegateway.com/passage/?search=Proverbs%206%3A3&version=ESV"
+  "link": "https://www.biblegateway.com/passage/?search=Proverbs%2022%3A25&version=ESV"
  },
  "x_trending": {
   "topics": [
+   {
+    "name": "Tesla Cybercabs Hit 15 Million Driverless Miles with Spotless Safety Record",
+    "headline": "Tesla Cybercabs Hit 15 Million Driverless Miles with Spotless Safety Record",
+    "summary": "",
+    "why": "",
+    "sentiment": null,
+    "accounts": [],
+    "search_term": "Tesla Cybercabs Hit 15",
+    "post_count": "25K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
+    "trending_since": null,
+    "link": "https://x.com/search?q=Tesla%20Cybercabs%20Hit%2015&src=typed_query",
+    "source": "News"
+   },
+   {
+    "name": "Dutch Senate Approves Crypto Tax on Unrealized Gains from 2029",
+    "headline": "Dutch Senate Approves Crypto Tax on Unrealized Gains from 2029",
+    "summary": "",
+    "why": "",
+    "sentiment": null,
+    "accounts": [],
+    "search_term": "Dutch Senate Approves Crypto",
+    "post_count": "16K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
+    "trending_since": null,
+    "link": "https://x.com/search?q=Dutch%20Senate%20Approves%20Crypto&src=typed_query",
+    "source": "News"
+   },
    {
     "name": "El Salvador Tops Global Safety Rankings After Homicide Plunge",
     "headline": "El Salvador Tops Global Safety Rankings After Homicide Plunge",
@@ -836,7 +866,7 @@
     "sentiment": null,
     "accounts": [],
     "search_term": "El Salvador Tops Global",
-    "post_count": "30K posts",
+    "post_count": "40K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
@@ -844,63 +874,33 @@
     "source": "News"
    },
    {
-    "name": "Tesla's 2026 Holiday Update Delivers FSD Improvements and Festive Features",
-    "headline": "Tesla's 2026 Holiday Update Delivers FSD Improvements and Festive Features",
+    "name": "Reuters Reports SpaceX Broadcom AI Chip Plans; Musk Denies",
+    "headline": "Reuters Reports SpaceX Broadcom AI Chip Plans; Musk Denies",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Tesla's 2026 Holiday Update",
-    "post_count": "71K posts",
+    "search_term": "Reuters Reports SpaceX Broadcom",
+    "post_count": "4.7K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Tesla%27s%202026%20Holiday%20Update&src=typed_query",
+    "link": "https://x.com/search?q=Reuters%20Reports%20SpaceX%20Broadcom&src=typed_query",
     "source": "News"
    },
    {
-    "name": "Meta's Muse AI Agent Gains Traction for Real Tasks Like Inbox Cleanup",
-    "headline": "Meta's Muse AI Agent Gains Traction for Real Tasks Like Inbox Cleanup",
+    "name": "Jordan Peterson Returns After 17 Months, Shares Illness Struggles and Christian Faith",
+    "headline": "Jordan Peterson Returns After 17 Months, Shares Illness Struggles and Christian Faith",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Meta's Muse AI Agent",
-    "post_count": "6.5K posts",
-    "category": "News",
-    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
-    "trending_since": null,
-    "link": "https://x.com/search?q=Meta%27s%20Muse%20AI%20Agent&src=typed_query",
-    "source": "News"
-   },
-   {
-    "name": "OpenAI Launches Skydive for Voice-Controlled Mac Use in ChatGPT",
-    "headline": "OpenAI Launches Skydive for Voice-Controlled Mac Use in ChatGPT",
-    "summary": "",
-    "why": "",
-    "sentiment": null,
-    "accounts": [],
-    "search_term": "OpenAI Launches Skydive",
-    "post_count": "199K posts",
-    "category": "News",
-    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
-    "trending_since": null,
-    "link": "https://x.com/search?q=OpenAI%20Launches%20Skydive&src=typed_query",
-    "source": "News"
-   },
-   {
-    "name": "Lord of the Rings: The Hunt for Gollum Teaser Drops with Returning Stars",
-    "headline": "Lord of the Rings: The Hunt for Gollum Teaser Drops with Returning Stars",
-    "summary": "",
-    "why": "",
-    "sentiment": null,
-    "accounts": [],
-    "search_term": "Lord",
-    "post_count": "223K posts",
+    "search_term": "Jordan Peterson Returns After",
+    "post_count": "2.3K posts",
     "category": "Entertainment",
     "category_style": "--kw-bg: #3b545a; --kw-border: #4f6f77; --kw-text: #e0f3f6;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Lord&src=typed_query",
+    "link": "https://x.com/search?q=Jordan%20Peterson%20Returns%20After&src=typed_query",
     "source": "Entertainment"
    }
   ],
