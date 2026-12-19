@@ -80,13 +80,14 @@
     "Proverbs 14:24",
     "Proverbs 6:3",
     "Proverbs 22:25",
-    "Proverbs 15:15"
+    "Proverbs 15:15",
+    "Proverbs 20:8"
   ],
   "current": {
-    "date": "2026-12-18",
-    "text": "All the days of the afflicted are evil, but the cheerful of heart has a continual feast.",
-    "focus": "Proverbs 15:15",
-    "ref": "Proverbs 15:15",
+    "date": "2026-12-19",
+    "text": "A king who sits on the throne of judgment winnows all evil with his eyes.",
+    "focus": "Proverbs 20:8",
+    "ref": "Proverbs 20:8",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -94,6 +95,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2015%3A15&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2020%3A8&version=ESV"
   }
 }
