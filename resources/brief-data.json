@@ -1,11 +1,11 @@
 {
- "date": "Sunday, December 20",
- "iso_date": "2026-12-20",
- "generated_at": "2026-12-20 05:01 CET",
- "generated_iso": "2026-12-20T05:01:09+01:00",
+ "date": "Monday, December 21",
+ "iso_date": "2026-12-21",
+ "generated_at": "2026-12-21 05:01 CET",
+ "generated_iso": "2026-12-21T05:01:06+01:00",
  "generated_clock": "5:01 am",
- "year_percent": 96.98630136986301,
- "day_of_year": 354,
+ "year_percent": 97.26027397260275,
+ "day_of_year": 355,
  "days_in_year": 365,
  "weather": {
   "location": "Copenhagen",
@@ -16,54 +16,54 @@
    "location": "Copenhagen"
   },
   "today": {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "label": "Today",
    "high": 6,
    "low": 5,
    "rain_chance": 100,
-   "rain_sum_mm": 4.7,
-   "rain_peak_time": "8:00 pm",
+   "rain_sum_mm": 6.3,
+   "rain_peak_time": "6:00 am",
    "rain_timeline": {
     "points": [
      {
       "hour": 6,
-      "precip": 16,
+      "precip": 90,
       "label": "6 am",
       "clock": "6:00 am"
      },
      {
       "hour": 7,
-      "precip": 4,
+      "precip": 86,
       "label": null,
       "clock": "7:00 am"
      },
      {
       "hour": 8,
-      "precip": 0,
+      "precip": 83,
       "label": null,
       "clock": "8:00 am"
      },
      {
       "hour": 9,
-      "precip": 0,
+      "precip": 81,
       "label": "9 am",
       "clock": "9:00 am"
      },
      {
       "hour": 10,
-      "precip": 0,
+      "precip": 73,
       "label": null,
       "clock": "10:00 am"
      },
      {
       "hour": 11,
-      "precip": 3,
+      "precip": 56,
       "label": null,
       "clock": "11:00 am"
      },
      {
       "hour": 12,
-      "precip": 8,
+      "precip": 33,
       "label": "12 pm",
       "clock": "12:00 pm"
      },
@@ -75,136 +75,136 @@
      },
      {
       "hour": 14,
-      "precip": 27,
+      "precip": 8,
       "label": null,
       "clock": "2:00 pm"
      },
      {
       "hour": 15,
-      "precip": 40,
+      "precip": 6,
       "label": "3 pm",
       "clock": "3:00 pm"
      },
      {
       "hour": 16,
-      "precip": 53,
+      "precip": 4,
       "label": null,
       "clock": "4:00 pm"
      },
      {
       "hour": 17,
-      "precip": 68,
+      "precip": 3,
       "label": null,
       "clock": "5:00 pm"
      },
      {
       "hour": 18,
-      "precip": 83,
+      "precip": 2,
       "label": "6 pm",
       "clock": "6:00 pm"
      },
      {
       "hour": 19,
-      "precip": 94,
+      "precip": 2,
       "label": null,
       "clock": "7:00 pm"
      },
      {
       "hour": 20,
-      "precip": 98,
+      "precip": 1,
       "label": null,
       "clock": "8:00 pm"
      },
      {
       "hour": 21,
-      "precip": 97,
+      "precip": 1,
       "label": "9 pm",
       "clock": "9:00 pm"
      },
      {
       "hour": 22,
-      "precip": 96,
+      "precip": 0,
       "label": null,
       "clock": "10:00 pm"
      },
      {
       "hour": 23,
-      "precip": 98,
+      "precip": 0,
       "label": "11 pm",
       "clock": "11:00 pm"
      }
     ],
-    "max_precip": 98,
-    "peak_time": "8:00 pm",
+    "max_precip": 90,
+    "peak_time": "6:00 am",
     "color": "#40c4ff"
    },
-   "wind_max": 18,
-   "wind_dir": 119,
-   "wind_color": "#a32295",
-   "uv_max": 0.35,
-   "sunrise": "8:36 am",
+   "wind_max": 10,
+   "wind_dir": 314,
+   "wind_color": "#6b00a8",
+   "uv_max": 0.55,
+   "sunrise": "8:37 am",
    "sunset": "3:38 pm",
    "code": 55,
    "condition": "Heavy Drizzle",
    "icon": "🌧️",
    "color": "#4682B4",
    "current": {
-    "temp": 6,
-    "feels_like": 2,
-    "code": 3,
-    "condition": "Overcast",
-    "icon": "☁️",
-    "color": "#87CEEB",
-    "wind": 18,
-    "wind_dir": 123,
-    "precip": 34
+    "temp": 5,
+    "feels_like": 3,
+    "code": 53,
+    "condition": "Drizzle",
+    "icon": "🌦️",
+    "color": "#4682B4",
+    "wind": 8,
+    "wind_dir": 331,
+    "precip": 95
    },
    "morning": {
+    "temp": 5,
+    "feels_like": 3,
+    "precip": 90,
+    "wind": 10,
+    "wind_dir": 321,
+    "wind_color": "#6b00a8",
+    "color": "#4682B4",
+    "condition": "Light Drizzle",
+    "icon": "🌦️",
+    "code": 51
+   },
+   "afternoon": {
     "temp": 6,
-    "feels_like": 2,
-    "precip": 16,
-    "wind": 15,
-    "wind_dir": 124,
-    "wind_color": "#8e159c",
+    "feels_like": 3,
+    "precip": 33,
+    "wind": 8,
+    "wind_dir": 293,
+    "wind_color": "#5a01a2",
     "color": "#87CEEB",
     "condition": "Overcast",
     "icon": "☁️",
     "code": 3
    },
-   "afternoon": {
+   "evening": {
     "temp": 6,
     "feels_like": 3,
-    "precip": 68,
-    "wind": 12,
-    "wind_dir": 120,
-    "wind_color": "#7a09a3",
-    "color": "#4682B4",
-    "condition": "Light Drizzle",
-    "icon": "🌦️",
-    "code": 51
-   },
-   "evening": {
-    "temp": 5,
-    "feels_like": 3,
-    "precip": 98,
-    "wind": 9,
-    "wind_dir": 143,
-    "wind_color": "#5d01a3",
-    "color": "#4682B4",
-    "condition": "Light Drizzle",
-    "icon": "🌦️",
-    "code": 51
+    "precip": 2,
+    "wind": 10,
+    "wind_dir": 172,
+    "wind_color": "#6700a7",
+    "color": "#87CEEB",
+    "condition": "Overcast",
+    "icon": "☁️",
+    "code": 3
    },
    "sun_path": {
-    "sunrise": "8:36 am",
+    "sunrise": "8:37 am",
     "sunset": "3:38 pm",
     "sun_x": 20.0,
     "sun_y": 66.0,
     "is_day": false,
-    "daylight": "7h 02m",
-    "rain_peak": "8:00 pm",
+    "daylight": "7h 01m",
+    "rain_peak": "6:00 am",
     "rain_on_arc": false,
-    "rain_x": 230.0,
+    "rain_x": 10.0,
     "rain_y": 58.0,
     "cy": 58,
     "start_x": 20.0,
@@ -227,15 +227,15 @@
      "label": "Rain"
     },
     "wind": {
-     "progress": 0.36,
-     "color": "#a32295",
-     "value": "18 km/h",
+     "progress": 0.2,
+     "color": "#6a00a8",
+     "value": "10 km/h",
      "label": "Wind"
     },
     "uv": {
-     "progress": 0.031818181818181815,
-     "color": "#5cb44e",
-     "value": "0.3",
+     "progress": 0.05,
+     "color": "#66b84d",
+     "value": "0.6",
      "label": "UV"
     },
     "temp": {
@@ -254,97 +254,97 @@
   },
   "upcoming": [
    {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "label": "Tomorrow",
     "high": 6,
-    "low": 6,
-    "rain_chance": 99,
-    "wind_max": 9,
-    "code": 51,
-    "condition": "Light Drizzle",
-    "icon": "🌦️",
+    "low": 5,
+    "rain_chance": 6,
+    "wind_max": 14,
+    "code": 55,
+    "condition": "Heavy Drizzle",
+    "icon": "🌧️",
     "color": "#4682B4",
-    "high_color": "#7ecbdd",
-    "low_color": "#69c9f1",
-    "rain_color": "#40c3fe",
-    "rain_progress": 0.99,
+    "high_color": "#74cae7",
+    "low_color": "#65c9f5",
+    "rain_color": "#385577",
+    "rain_progress": 0.06,
     "rain_timeline": {
      "points": [
       {
        "hour": 0,
-       "precip": 99,
+       "precip": 0,
        "label": "12 am",
        "clock": "12:00 am"
       },
       {
        "hour": 1,
-       "precip": 96,
+       "precip": 0,
        "label": null,
        "clock": "1:00 am"
       },
       {
        "hour": 2,
-       "precip": 84,
+       "precip": 0,
        "label": null,
        "clock": "2:00 am"
       },
       {
        "hour": 3,
-       "precip": 68,
+       "precip": 0,
        "label": null,
        "clock": "3:00 am"
       },
       {
        "hour": 4,
-       "precip": 57,
+       "precip": 0,
        "label": null,
        "clock": "4:00 am"
       },
       {
        "hour": 5,
-       "precip": 56,
+       "precip": 1,
        "label": null,
        "clock": "5:00 am"
       },
       {
        "hour": 6,
-       "precip": 61,
+       "precip": 1,
        "label": null,
        "clock": "6:00 am"
       },
       {
        "hour": 7,
-       "precip": 61,
+       "precip": 2,
        "label": null,
        "clock": "7:00 am"
       },
       {
        "hour": 8,
-       "precip": 54,
+       "precip": 2,
        "label": null,
        "clock": "8:00 am"
       },
       {
        "hour": 9,
-       "precip": 42,
+       "precip": 2,
        "label": "9 am",
        "clock": "9:00 am"
       },
       {
        "hour": 10,
-       "precip": 31,
+       "precip": 2,
        "label": null,
        "clock": "10:00 am"
       },
       {
        "hour": 11,
-       "precip": 20,
+       "precip": 1,
        "label": null,
        "clock": "11:00 am"
       },
       {
        "hour": 12,
-       "precip": 8,
+       "precip": 0,
        "label": "12 pm",
        "clock": "12:00 pm"
       },
@@ -356,13 +356,13 @@
       },
       {
        "hour": 14,
-       "precip": 0,
+       "precip": 1,
        "label": null,
        "clock": "2:00 pm"
       },
       {
        "hour": 15,
-       "precip": 0,
+       "precip": 1,
        "label": "3 pm",
        "clock": "3:00 pm"
       },
@@ -374,13 +374,13 @@
       },
       {
        "hour": 17,
-       "precip": 2,
+       "precip": 1,
        "label": null,
        "clock": "5:00 pm"
       },
       {
        "hour": 18,
-       "precip": 1,
+       "precip": 0,
        "label": "6 pm",
        "clock": "6:00 pm"
       },
@@ -392,50 +392,50 @@
       },
       {
        "hour": 20,
-       "precip": 0,
+       "precip": 2,
        "label": null,
        "clock": "8:00 pm"
       },
       {
        "hour": 21,
-       "precip": 0,
+       "precip": 4,
        "label": "9 pm",
        "clock": "9:00 pm"
       },
       {
        "hour": 22,
-       "precip": 0,
+       "precip": 6,
        "label": null,
        "clock": "10:00 pm"
       },
       {
        "hour": 23,
-       "precip": 2,
+       "precip": 5,
        "label": "11 pm",
        "clock": "11:00 pm"
       }
      ],
-     "max_precip": 99,
-     "peak_time": "12:00 am",
-     "color": "#40c3fe"
+     "max_precip": 6,
+     "peak_time": "10:00 pm",
+     "color": "#385577"
     },
-    "rain_peak_time": "12:00 am"
+    "rain_peak_time": "10:00 pm"
    },
    {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "label": "In 2 Days",
-    "high": 6,
-    "low": 5,
-    "rain_chance": 10,
-    "wind_max": 13,
-    "code": 51,
-    "condition": "Light Drizzle",
+    "high": 5,
+    "low": 4,
+    "rain_chance": 44,
+    "wind_max": 21,
+    "code": 53,
+    "condition": "Drizzle",
     "icon": "🌦️",
     "color": "#4682B4",
-    "high_color": "#72cae9",
-    "low_color": "#59c7ff",
-    "rain_color": "#385a7c",
-    "rain_progress": 0.1,
+    "high_color": "#67c9f3",
+    "low_color": "#57c2ff",
+    "rain_color": "#3b82ae",
+    "rain_progress": 0.44,
     "rain_timeline": {
      "points": [
       {
@@ -446,73 +446,73 @@
       },
       {
        "hour": 1,
-       "precip": 6,
+       "precip": 2,
        "label": null,
        "clock": "1:00 am"
       },
       {
        "hour": 2,
-       "precip": 6,
+       "precip": 1,
        "label": null,
        "clock": "2:00 am"
       },
       {
        "hour": 3,
-       "precip": 6,
+       "precip": 0,
        "label": null,
        "clock": "3:00 am"
       },
       {
        "hour": 4,
-       "precip": 6,
+       "precip": 0,
        "label": null,
        "clock": "4:00 am"
       },
       {
        "hour": 5,
-       "precip": 7,
+       "precip": 0,
        "label": null,
        "clock": "5:00 am"
       },
       {
        "hour": 6,
-       "precip": 9,
+       "precip": 1,
        "label": null,
        "clock": "6:00 am"
       },
       {
        "hour": 7,
-       "precip": 10,
+       "precip": 2,
        "label": null,
        "clock": "7:00 am"
       },
       {
        "hour": 8,
-       "precip": 8,
+       "precip": 2,
        "label": null,
        "clock": "8:00 am"
       },
       {
        "hour": 9,
-       "precip": 6,
+       "precip": 2,
        "label": "9 am",
        "clock": "9:00 am"
       },
       {
        "hour": 10,
-       "precip": 4,
+       "precip": 2,
        "label": null,
        "clock": "10:00 am"
       },
       {
        "hour": 11,
-       "precip": 4,
+       "precip": 3,
        "label": null,
        "clock": "11:00 am"
       },
       {
        "hour": 12,
-       "precip": 5,
+       "precip": 4,
        "label": "12 pm",
        "clock": "12:00 pm"
       },
@@ -524,112 +524,112 @@
       },
       {
        "hour": 14,
-       "precip": 5,
+       "precip": 9,
        "label": null,
        "clock": "2:00 pm"
       },
       {
        "hour": 15,
-       "precip": 3,
+       "precip": 13,
        "label": "3 pm",
        "clock": "3:00 pm"
       },
       {
        "hour": 16,
-       "precip": 2,
+       "precip": 18,
        "label": null,
        "clock": "4:00 pm"
       },
       {
        "hour": 17,
-       "precip": 2,
+       "precip": 24,
        "label": null,
        "clock": "5:00 pm"
       },
       {
        "hour": 18,
-       "precip": 2,
+       "precip": 30,
        "label": "6 pm",
        "clock": "6:00 pm"
       },
       {
        "hour": 19,
-       "precip": 2,
+       "precip": 35,
        "label": null,
        "clock": "7:00 pm"
       },
       {
        "hour": 20,
-       "precip": 3,
+       "precip": 36,
        "label": null,
        "clock": "8:00 pm"
       },
       {
        "hour": 21,
-       "precip": 5,
+       "precip": 35,
        "label": "9 pm",
        "clock": "9:00 pm"
       },
       {
        "hour": 22,
-       "precip": 6,
+       "precip": 37,
        "label": null,
        "clock": "10:00 pm"
       },
       {
        "hour": 23,
-       "precip": 5,
+       "precip": 44,
        "label": "11 pm",
        "clock": "11:00 pm"
       }
      ],
-     "max_precip": 10,
-     "peak_time": "7:00 am",
-     "color": "#385a7c"
+     "max_precip": 44,
+     "peak_time": "11:00 pm",
+     "color": "#3b82ae"
     },
-    "rain_peak_time": "7:00 am"
+    "rain_peak_time": "11:00 pm"
    }
   ],
   "morning": {
+   "temp": 5,
+   "feels_like": 3,
+   "precip": 90,
+   "wind": 10,
+   "wind_dir": 321,
+   "wind_color": "#6b00a8",
+   "color": "#4682B4",
+   "condition": "Light Drizzle",
+   "icon": "🌦️",
+   "code": 51
+  },
+  "afternoon": {
    "temp": 6,
-   "feels_like": 2,
-   "precip": 16,
-   "wind": 15,
-   "wind_dir": 124,
-   "wind_color": "#8e159c",
+   "feels_like": 3,
+   "precip": 33,
+   "wind": 8,
+   "wind_dir": 293,
+   "wind_color": "#5a01a2",
    "color": "#87CEEB",
    "condition": "Overcast",
    "icon": "☁️",
    "code": 3
   },
-  "afternoon": {
+  "evening": {
    "temp": 6,
    "feels_like": 3,
-   "precip": 68,
-   "wind": 12,
-   "wind_dir": 120,
-   "wind_color": "#7a09a3",
-   "color": "#4682B4",
-   "condition": "Light Drizzle",
-   "icon": "🌦️",
-   "code": 51
+   "precip": 2,
+   "wind": 10,
+   "wind_dir": 172,
+   "wind_color": "#6700a7",
+   "color": "#87CEEB",
+   "condition": "Overcast",
+   "icon": "☁️",
+   "code": 3
   },
-  "evening": {
-   "temp": 5,
-   "feels_like": 3,
-   "precip": 98,
-   "wind": 9,
-   "wind_dir": 143,
-   "wind_color": "#5d01a3",
-   "color": "#4682B4",
-   "condition": "Light Drizzle",
-   "icon": "🌦️",
-   "code": 51
-  },
-  "sunrise": "8:36 am",
+  "sunrise": "8:37 am",
   "sunset": "3:38 pm",
   "daily_precip": 100,
-  "rain_peak_time": "8:00 pm"
+  "rain_peak_time": "6:00 am"
  },
  "stocks": {
   "S&P": {
@@ -776,47 +776,47 @@
  },
  "copenhagen": [
   {
-   "headline": "Citizenship test scandal forces 120 to retake passed exam.",
-   "ai_summary": "Citizenship test scandal forces 120 to retake passed exam.",
+   "headline": "<span class=\"keyword-badges\"><span class=\"keyword-badge\" style=\"--kw-bg: #2f3f5c; --kw-border: #3f567a; --kw-text: #d9e6ff;\">CitizenshipLanguageTest</span></span><span class=\"keyword-text\">120 future Danish citizens must retake language test they already passed.</span>",
+   "ai_summary": "[Citizenship Language Test] 120 future Danish citizens must retake language test they already passed.",
    "link": "https://cphpost.dk/2026-12-19/news/round-up/120-applicants-must-retake-danish-test-for-citizenship-2/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "COVID and flu surge hits Denmark before Christmas.",
-   "ai_summary": "COVID and flu surge hits Denmark before Christmas.",
+   "headline": "<span class=\"keyword-badges\"><span class=\"keyword-badge\" style=\"--kw-bg: #2f3f5c; --kw-border: #3f567a; --kw-text: #d9e6ff;\">CovidFluSurge</span></span><span class=\"keyword-text\">COVID-19 and flu infections reach high levels across Denmark before Christmas.</span>",
+   "ai_summary": "[COVID & Flu Surge] COVID-19 and flu infections reach high levels across Denmark before Christmas.",
    "link": "https://cphpost.dk/2026-12-19/news/round-up/covid-19-and-flu-infections-reach-high-levels-in-denmark-ahead-of-christmas/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Nearly 82,000 medical helpline calls waited over one hour.",
-   "ai_summary": "Nearly 82,000 medical helpline calls waited over one hour.",
+   "headline": "<span class=\"keyword-badges\"><span class=\"keyword-badge\" style=\"--kw-bg: #5a3a2e; --kw-border: #7a4f3e; --kw-text: #ffe1d3;\">MedicalHelplineDelays</span></span><span class=\"keyword-text\">Nearly 82,000 calls to Denmark’s medical helplines waited over one hour.</span>",
+   "ai_summary": "[Medical Helpline Delays] Nearly 82,000 calls to Denmark’s medical helplines waited over one hour.",
    "link": "https://cphpost.dk/2026-12-19/news/round-up/nearly-82000-calls-to-denmarks-medical-helplines-took-more-than-an-hour-to-answer/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "120 citizenship applicants must retake Danish language test.",
-   "ai_summary": "120 citizenship applicants must retake Danish language test.",
+   "headline": "<span class=\"keyword-badges\"><span class=\"keyword-badge\" style=\"--kw-bg: #2f3f5c; --kw-border: #3f567a; --kw-text: #d9e6ff;\">CitizenshipRetest</span></span><span class=\"keyword-text\">120 citizenship applicants must retake Danish language test they previously passed.</span>",
+   "ai_summary": "[Citizenship Retest] 120 citizenship applicants must retake Danish language test they previously passed.",
    "link": "https://cphpost.dk/2026-12-19/general/120-applicants-must-retake-danish-test-for-citizenship/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Denmark may ban electric scooters or raise rider age.",
-   "ai_summary": "Denmark may ban electric scooters or raise rider age.",
+   "headline": "<span class=\"keyword-badges\"><span class=\"keyword-badge\" style=\"--kw-bg: #2f3f5c; --kw-border: #3f567a; --kw-text: #d9e6ff;\">ElectricScooterBan</span></span><span class=\"keyword-text\">Denmark considers banning electric scooters or raising minimum rider age to 18.</span>",
+   "ai_summary": "[Electric Scooter Ban] Denmark considers banning electric scooters or raising minimum rider age to 18.",
    "link": "https://cphpost.dk/2026-12-19/news/round-up/denmark-considers-banning-electric-scooters-or-raising-the-minimum-age-for-riders/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "New figures reveal immigrant crime rates compared to Danes.",
-   "ai_summary": "New figures reveal immigrant crime rates compared to Danes.",
+   "headline": "<span class=\"keyword-badges\"><span class=\"keyword-badge\" style=\"--kw-bg: #5a5a2e; --kw-border: #78783e; --kw-text: #fff6c9;\">ImmigrantCrimeStats</span></span><span class=\"keyword-text\">New numbers reveal crime rates among immigrants and descendants in Denmark.</span>",
+   "ai_summary": "[Immigrant Crime Stats] New numbers reveal crime rates among immigrants and descendants in Denmark.",
    "link": "https://cphpost.dk/2026-12-19/life-in-denmark/heres-what-the-numbers-show-about-crime-rates-among-immigrants-in-denmark/",
    "source": "The Copenhagen Post"
   }
  ],
  "south_africa": [],
  "scripture": {
-  "text": "It is better to live in a corner of the housetop than in a house shared with a quarrelsome wife.",
-  "focus": "Proverbs 25:24",
-  "ref": "Proverbs 25:24",
+  "text": "One who is full loathes honey, but to one who is hungry everything bitter is sweet.",
+  "focus": "Proverbs 27:7",
+  "ref": "Proverbs 27:7",
   "book": "Proverbs",
   "translation": "Esv",
   "translation_label": "English Standard Version",
@@ -824,83 +824,83 @@
    "name": "English Standard Version",
    "url": "https://www.esv.org/"
   },
-  "link": "https://www.biblegateway.com/passage/?search=Proverbs%2025%3A24&version=ESV"
+  "link": "https://www.biblegateway.com/passage/?search=Proverbs%2027%3A7&version=ESV"
  },
  "x_trending": {
   "topics": [
    {
-    "name": "Grok Bot Users Adapt to New Usage Limits and Options",
-    "headline": "Grok Bot Users Adapt to New Usage Limits and Options",
+    "name": "All Net Job Growth in Canada Goes to Immigrants as Native Employment Drops",
+    "headline": "All Net Job Growth in Canada Goes to Immigrants as Native Employment Drops",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Grok Bot Users Adapt",
-    "post_count": "9.5K posts",
+    "search_term": "All Net Job Growth",
+    "post_count": "9.1K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Grok%20Bot%20Users%20Adapt&src=typed_query",
+    "link": "https://x.com/search?q=All%20Net%20Job%20Growth&src=typed_query",
     "source": "News"
    },
    {
-    "name": "AI Simulations Cut Toilet and Urinal Splashback Dramatically",
-    "headline": "AI Simulations Cut Toilet and Urinal Splashback Dramatically",
+    "name": "Elon Musk Explains Grok Bot Usage Limits and Data Sharing Needs",
+    "headline": "Elon Musk Explains Grok Bot Usage Limits and Data Sharing Needs",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "AI Simulations Cut Toilet",
-    "post_count": "948 posts",
+    "search_term": "Elon Musk Explains Grok",
+    "post_count": "74K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
+    "trending_since": null,
+    "link": "https://x.com/search?q=Elon%20Musk%20Explains%20Grok&src=typed_query",
+    "source": "News"
+   },
+   {
+    "name": "Elon Musk Plans to Hide Engagement Metrics from X Main Feed",
+    "headline": "Elon Musk Plans to Hide Engagement Metrics from X Main Feed",
+    "summary": "",
+    "why": "",
+    "sentiment": null,
+    "accounts": [],
+    "search_term": "Elon Musk Plans",
+    "post_count": "117K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
+    "trending_since": null,
+    "link": "https://x.com/search?q=Elon%20Musk%20Plans&src=typed_query",
+    "source": "News"
+   },
+   {
+    "name": "SpaceX Engineer Mark Juncosa Spins Phone in Calm Starship Chat with Musk",
+    "headline": "SpaceX Engineer Mark Juncosa Spins Phone in Calm Starship Chat with Musk",
+    "summary": "",
+    "why": "",
+    "sentiment": null,
+    "accounts": [],
+    "search_term": "SpaceX Engineer Mark Juncosa",
+    "post_count": "2.8K posts",
     "category": "Entertainment",
     "category_style": "--kw-bg: #3b545a; --kw-border: #4f6f77; --kw-text: #e0f3f6;",
-    "trending_since": "Now",
-    "link": "https://x.com/search?q=AI%20Simulations%20Cut%20Toilet&src=typed_query",
+    "trending_since": null,
+    "link": "https://x.com/search?q=SpaceX%20Engineer%20Mark%20Juncosa&src=typed_query",
     "source": "Entertainment"
    },
    {
-    "name": "Grok Bot Users Hit Sudden Usage Limit Spikes as Musk Promises Fixes",
-    "headline": "Grok Bot Users Hit Sudden Usage Limit Spikes as Musk Promises Fixes",
+    "name": "Earliest Revelation Manuscript Fragment Dated to Second Century",
+    "headline": "Earliest Revelation Manuscript Fragment Dated to Second Century",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Grok Bot Users Hit",
-    "post_count": "39K posts",
+    "search_term": "Earliest Revelation Manuscript Fragment",
+    "post_count": "1.3K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Grok%20Bot%20Users%20Hit&src=typed_query",
-    "source": "News"
-   },
-   {
-    "name": "Two Afghan Men Jailed 33 Years for Train Rape of 14-Year-Old Girl",
-    "headline": "Two Afghan Men Jailed 33 Years for Train Rape of 14-Year-Old Girl",
-    "summary": "",
-    "why": "",
-    "sentiment": null,
-    "accounts": [],
-    "search_term": "Two Afghan Men Jailed",
-    "post_count": "72K posts",
-    "category": "News",
-    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
-    "trending_since": null,
-    "link": "https://x.com/search?q=Two%20Afghan%20Men%20Jailed&src=typed_query",
-    "source": "News"
-   },
-   {
-    "name": "AI Hackers Ditch Missions for Video Games in Tracebit Tests",
-    "headline": "AI Hackers Ditch Missions for Video Games in Tracebit Tests",
-    "summary": "",
-    "why": "",
-    "sentiment": null,
-    "accounts": [],
-    "search_term": "AI Hackers Ditch Missions",
-    "post_count": "5.5K posts",
-    "category": "News",
-    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
-    "trending_since": null,
-    "link": "https://x.com/search?q=AI%20Hackers%20Ditch%20Missions&src=typed_query",
+    "link": "https://x.com/search?q=Earliest%20Revelation%20Manuscript%20Fragment&src=typed_query",
     "source": "News"
    }
   ],

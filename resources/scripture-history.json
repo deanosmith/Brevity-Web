@@ -82,13 +82,14 @@
     "Proverbs 22:25",
     "Proverbs 15:15",
     "Proverbs 20:8",
-    "Proverbs 25:24"
+    "Proverbs 25:24",
+    "Proverbs 27:7"
   ],
   "current": {
-    "date": "2026-12-20",
-    "text": "It is better to live in a corner of the housetop than in a house shared with a quarrelsome wife.",
-    "focus": "Proverbs 25:24",
-    "ref": "Proverbs 25:24",
+    "date": "2026-12-21",
+    "text": "One who is full loathes honey, but to one who is hungry everything bitter is sweet.",
+    "focus": "Proverbs 27:7",
+    "ref": "Proverbs 27:7",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -96,6 +97,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2025%3A24&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2027%3A7&version=ESV"
   }
 }
