@@ -85,13 +85,14 @@
     "Proverbs 25:24",
     "Proverbs 27:7",
     "Ecclesiastes 8:3",
-    "Proverbs 6:2"
+    "Proverbs 6:2",
+    "Proverbs 10:20"
   ],
   "current": {
-    "date": "2026-12-23",
-    "text": "if you are snared in the words of your mouth, caught in the words of your mouth,",
-    "focus": "Proverbs 6:2",
-    "ref": "Proverbs 6:2",
+    "date": "2026-12-24",
+    "text": "The tongue of the righteous is choice silver; the heart of the wicked is of little worth.",
+    "focus": "Proverbs 10:20",
+    "ref": "Proverbs 10:20",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -99,6 +100,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%206%3A2&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2010%3A20&version=ESV"
   }
 }
