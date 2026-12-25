@@ -86,20 +86,21 @@
     "Proverbs 27:7",
     "Ecclesiastes 8:3",
     "Proverbs 6:2",
-    "Proverbs 10:20"
+    "Proverbs 10:20",
+    "Ecclesiastes 7:8"
   ],
   "current": {
-    "date": "2026-12-24",
-    "text": "The tongue of the righteous is choice silver; the heart of the wicked is of little worth.",
-    "focus": "Proverbs 10:20",
-    "ref": "Proverbs 10:20",
-    "book": "Proverbs",
+    "date": "2026-12-25",
+    "text": "Better is the end of a thing than its beginning, and the patient in spirit is better than the proud in spirit.",
+    "focus": "Ecclesiastes 7:8",
+    "ref": "Ecclesiastes 7:8",
+    "book": "Ecclesiastes",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2010%3A20&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%207%3A8&version=ESV"
   }
 }
