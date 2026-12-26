@@ -87,20 +87,21 @@
     "Ecclesiastes 8:3",
     "Proverbs 6:2",
     "Proverbs 10:20",
-    "Ecclesiastes 7:8"
+    "Ecclesiastes 7:8",
+    "Proverbs 30:27"
   ],
   "current": {
-    "date": "2026-12-25",
-    "text": "Better is the end of a thing than its beginning, and the patient in spirit is better than the proud in spirit.",
-    "focus": "Ecclesiastes 7:8",
-    "ref": "Ecclesiastes 7:8",
-    "book": "Ecclesiastes",
+    "date": "2026-12-26",
+    "text": "the locusts have no king, yet all of them march in rank;",
+    "focus": "Proverbs 30:27",
+    "ref": "Proverbs 30:27",
+    "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%207%3A8&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2030%3A27&version=ESV"
   }
 }
