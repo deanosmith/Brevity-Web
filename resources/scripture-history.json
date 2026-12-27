@@ -88,13 +88,14 @@
     "Proverbs 6:2",
     "Proverbs 10:20",
     "Ecclesiastes 7:8",
-    "Proverbs 30:27"
+    "Proverbs 30:27",
+    "Proverbs 18:9"
   ],
   "current": {
-    "date": "2026-12-26",
-    "text": "the locusts have no king, yet all of them march in rank;",
-    "focus": "Proverbs 30:27",
-    "ref": "Proverbs 30:27",
+    "date": "2026-12-27",
+    "text": "Whoever is slack in his work is a brother to him who destroys.",
+    "focus": "Proverbs 18:9",
+    "ref": "Proverbs 18:9",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -102,6 +103,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2030%3A27&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2018%3A9&version=ESV"
   }
 }
