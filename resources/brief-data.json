@@ -1,11 +1,11 @@
 {
- "date": "Sunday, December 27",
- "iso_date": "2026-12-27",
- "generated_at": "2026-12-27 05:01 CET",
- "generated_iso": "2026-12-27T05:01:07+01:00",
+ "date": "Monday, December 28",
+ "iso_date": "2026-12-28",
+ "generated_at": "2026-12-28 05:01 CET",
+ "generated_iso": "2026-12-28T05:01:32+01:00",
  "generated_clock": "5:01 am",
- "year_percent": 98.9041095890411,
- "day_of_year": 361,
+ "year_percent": 99.17808219178083,
+ "day_of_year": 362,
  "days_in_year": 365,
  "weather": {
   "location": "Copenhagen",
@@ -16,60 +16,60 @@
    "location": "Copenhagen"
   },
   "today": {
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "label": "Today",
    "high": 8,
    "low": 6,
    "rain_chance": 100,
-   "rain_sum_mm": 2.9,
-   "rain_peak_time": "7:00 am",
+   "rain_sum_mm": 4.6,
+   "rain_peak_time": "6:00 am",
    "rain_timeline": {
     "points": [
      {
       "hour": 6,
-      "precip": 76,
+      "precip": 46,
       "label": "6 am",
       "clock": "6:00 am"
      },
      {
       "hour": 7,
-      "precip": 100,
+      "precip": 24,
       "label": null,
       "clock": "7:00 am"
      },
      {
       "hour": 8,
-      "precip": 100,
+      "precip": 20,
       "label": null,
       "clock": "8:00 am"
      },
      {
       "hour": 9,
-      "precip": 90,
+      "precip": 24,
       "label": "9 am",
       "clock": "9:00 am"
      },
      {
       "hour": 10,
-      "precip": 73,
+      "precip": 25,
       "label": null,
       "clock": "10:00 am"
      },
      {
       "hour": 11,
-      "precip": 49,
+      "precip": 18,
       "label": null,
       "clock": "11:00 am"
      },
      {
       "hour": 12,
-      "precip": 21,
+      "precip": 9,
       "label": "12 pm",
       "clock": "12:00 pm"
      },
      {
       "hour": 13,
-      "precip": 0,
+      "precip": 2,
       "label": null,
       "clock": "1:00 pm"
      },
@@ -111,73 +111,73 @@
      },
      {
       "hour": 20,
-      "precip": 3,
+      "precip": 1,
       "label": null,
       "clock": "8:00 pm"
      },
      {
       "hour": 21,
-      "precip": 8,
+      "precip": 1,
       "label": "9 pm",
       "clock": "9:00 pm"
      },
      {
       "hour": 22,
-      "precip": 20,
+      "precip": 2,
       "label": null,
       "clock": "10:00 pm"
      },
      {
       "hour": 23,
-      "precip": 44,
+      "precip": 3,
       "label": "11 pm",
       "clock": "11:00 pm"
      }
     ],
-    "max_precip": 100,
-    "peak_time": "7:00 am",
+    "max_precip": 46,
+    "peak_time": "6:00 am",
     "color": "#40c4ff"
    },
-   "wind_max": 29,
-   "wind_dir": 238,
-   "wind_color": "#db5d68",
-   "uv_max": 0.65,
+   "wind_max": 32,
+   "wind_dir": 262,
+   "wind_color": "#e48255",
+   "uv_max": 0.75,
    "sunrise": "8:39 am",
-   "sunset": "3:42 pm",
+   "sunset": "3:43 pm",
    "code": 53,
    "condition": "Drizzle",
    "icon": "🌦️",
    "color": "#4682B4",
    "current": {
-    "temp": 8,
-    "feels_like": 3,
-    "code": 3,
-    "condition": "Overcast",
-    "icon": "☁️",
-    "color": "#87CEEB",
-    "wind": 28,
-    "wind_dir": 234,
-    "precip": 38
+    "temp": 6,
+    "feels_like": 1,
+    "code": 53,
+    "condition": "Drizzle",
+    "icon": "🌦️",
+    "color": "#4682B4",
+    "wind": 26,
+    "wind_dir": 223,
+    "precip": 77
    },
    "morning": {
     "temp": 7,
-    "feels_like": 2,
-    "precip": 100,
-    "wind": 29,
-    "wind_dir": 266,
-    "wind_color": "#db5d68",
+    "feels_like": 4,
+    "precip": 46,
+    "wind": 26,
+    "wind_dir": 257,
+    "wind_color": "#cf4f73",
     "color": "#4682B4",
-    "condition": "Drizzle",
+    "condition": "Light Drizzle",
     "icon": "🌦️",
-    "code": 53
+    "code": 51
    },
    "afternoon": {
     "temp": 7,
     "feels_like": 2,
-    "precip": 21,
-    "wind": 23,
-    "wind_dir": 243,
-    "wind_color": "#bf3b82",
+    "precip": 9,
+    "wind": 32,
+    "wind_dir": 280,
+    "wind_color": "#e48255",
     "color": "#87CEEB",
     "condition": "Overcast",
     "icon": "☁️",
@@ -185,24 +185,24 @@
    },
    "evening": {
     "temp": 6,
-    "feels_like": 1,
-    "precip": 44,
-    "wind": 22,
-    "wind_dir": 229,
-    "wind_color": "#bb3687",
+    "feels_like": 0,
+    "precip": 3,
+    "wind": 31,
+    "wind_dir": 278,
+    "wind_color": "#e3775a",
     "color": "#87CEEB",
-    "condition": "Overcast",
-    "icon": "☁️",
-    "code": 3
+    "condition": "Partly Cloudy",
+    "icon": "⛅️",
+    "code": 1
    },
    "sun_path": {
     "sunrise": "8:39 am",
-    "sunset": "3:42 pm",
+    "sunset": "3:43 pm",
     "sun_x": 20.0,
     "sun_y": 66.0,
     "is_day": false,
-    "daylight": "7h 03m",
-    "rain_peak": "7:00 am",
+    "daylight": "7h 04m",
+    "rain_peak": "6:00 am",
     "rain_on_arc": false,
     "rain_x": 10.0,
     "rain_y": 58.0,
@@ -227,15 +227,15 @@
      "label": "Rain"
     },
     "wind": {
-     "progress": 0.58,
-     "color": "#dc5e67",
-     "value": "29 km/h",
+     "progress": 0.64,
+     "color": "#e48255",
+     "value": "32 km/h",
      "label": "Wind"
     },
     "uv": {
-     "progress": 0.05909090909090909,
-     "color": "#6ab94c",
-     "value": "0.7",
+     "progress": 0.06818181818181818,
+     "color": "#6fbb4c",
+     "value": "0.8",
      "label": "UV"
     },
     "temp": {
@@ -254,205 +254,37 @@
   },
   "upcoming": [
    {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "label": "Tomorrow",
-    "high": 8,
+    "high": 7,
     "low": 6,
-    "rain_chance": 100,
-    "wind_max": 32,
+    "rain_chance": 45,
+    "wind_max": 27,
     "code": 61,
     "condition": "Light Rain",
     "icon": "🌧️",
     "color": "#4682B4",
-    "high_color": "#9acdc3",
-    "low_color": "#6bc9ef",
-    "rain_color": "#40c4ff",
-    "rain_progress": 1.0,
+    "high_color": "#90cdcd",
+    "low_color": "#74cae7",
+    "rain_color": "#3b83af",
+    "rain_progress": 0.45,
     "rain_timeline": {
      "points": [
       {
        "hour": 0,
-       "precip": 74,
+       "precip": 3,
        "label": "12 am",
        "clock": "12:00 am"
       },
       {
        "hour": 1,
-       "precip": 96,
-       "label": null,
-       "clock": "1:00 am"
-      },
-      {
-       "hour": 2,
-       "precip": 100,
-       "label": null,
-       "clock": "2:00 am"
-      },
-      {
-       "hour": 3,
-       "precip": 100,
-       "label": null,
-       "clock": "3:00 am"
-      },
-      {
-       "hour": 4,
-       "precip": 100,
-       "label": null,
-       "clock": "4:00 am"
-      },
-      {
-       "hour": 5,
-       "precip": 76,
-       "label": null,
-       "clock": "5:00 am"
-      },
-      {
-       "hour": 6,
-       "precip": 43,
-       "label": null,
-       "clock": "6:00 am"
-      },
-      {
-       "hour": 7,
-       "precip": 18,
-       "label": null,
-       "clock": "7:00 am"
-      },
-      {
-       "hour": 8,
-       "precip": 12,
-       "label": null,
-       "clock": "8:00 am"
-      },
-      {
-       "hour": 9,
-       "precip": 15,
-       "label": "9 am",
-       "clock": "9:00 am"
-      },
-      {
-       "hour": 10,
-       "precip": 16,
-       "label": null,
-       "clock": "10:00 am"
-      },
-      {
-       "hour": 11,
-       "precip": 12,
-       "label": null,
-       "clock": "11:00 am"
-      },
-      {
-       "hour": 12,
-       "precip": 6,
-       "label": "12 pm",
-       "clock": "12:00 pm"
-      },
-      {
-       "hour": 13,
-       "precip": 2,
-       "label": null,
-       "clock": "1:00 pm"
-      },
-      {
-       "hour": 14,
-       "precip": 0,
-       "label": null,
-       "clock": "2:00 pm"
-      },
-      {
-       "hour": 15,
-       "precip": 0,
-       "label": "3 pm",
-       "clock": "3:00 pm"
-      },
-      {
-       "hour": 16,
-       "precip": 0,
-       "label": null,
-       "clock": "4:00 pm"
-      },
-      {
-       "hour": 17,
-       "precip": 0,
-       "label": null,
-       "clock": "5:00 pm"
-      },
-      {
-       "hour": 18,
-       "precip": 0,
-       "label": "6 pm",
-       "clock": "6:00 pm"
-      },
-      {
-       "hour": 19,
-       "precip": 0,
-       "label": null,
-       "clock": "7:00 pm"
-      },
-      {
-       "hour": 20,
-       "precip": 0,
-       "label": null,
-       "clock": "8:00 pm"
-      },
-      {
-       "hour": 21,
-       "precip": 0,
-       "label": "9 pm",
-       "clock": "9:00 pm"
-      },
-      {
-       "hour": 22,
-       "precip": 0,
-       "label": null,
-       "clock": "10:00 pm"
-      },
-      {
-       "hour": 23,
-       "precip": 2,
-       "label": "11 pm",
-       "clock": "11:00 pm"
-      }
-     ],
-     "max_precip": 100,
-     "peak_time": "2:00 am",
-     "color": "#40c4ff"
-    },
-    "rain_peak_time": "2:00 am"
-   },
-   {
-    "date": "2026-12-29",
-    "label": "In 2 Days",
-    "high": 7,
-    "low": 5,
-    "rain_chance": 50,
-    "wind_max": 26,
-    "code": 53,
-    "condition": "Drizzle",
-    "icon": "🌦️",
-    "color": "#4682B4",
-    "high_color": "#85ccd7",
-    "low_color": "#5ec8fb",
-    "rain_color": "#3c89b6",
-    "rain_progress": 0.5,
-    "rain_timeline": {
-     "points": [
-      {
-       "hour": 0,
        "precip": 4,
-       "label": "12 am",
-       "clock": "12:00 am"
-      },
-      {
-       "hour": 1,
-       "precip": 6,
        "label": null,
        "clock": "1:00 am"
       },
       {
        "hour": 2,
-       "precip": 6,
+       "precip": 5,
        "label": null,
        "clock": "2:00 am"
       },
@@ -464,151 +296,319 @@
       },
       {
        "hour": 4,
-       "precip": 6,
-       "label": null,
-       "clock": "4:00 am"
-      },
-      {
-       "hour": 5,
-       "precip": 7,
-       "label": null,
-       "clock": "5:00 am"
-      },
-      {
-       "hour": 6,
        "precip": 8,
        "label": null,
+       "clock": "4:00 am"
+      },
+      {
+       "hour": 5,
+       "precip": 10,
+       "label": null,
+       "clock": "5:00 am"
+      },
+      {
+       "hour": 6,
+       "precip": 13,
+       "label": null,
        "clock": "6:00 am"
       },
       {
        "hour": 7,
-       "precip": 10,
+       "precip": 18,
        "label": null,
        "clock": "7:00 am"
       },
       {
        "hour": 8,
-       "precip": 13,
+       "precip": 27,
        "label": null,
        "clock": "8:00 am"
       },
       {
        "hour": 9,
-       "precip": 16,
+       "precip": 38,
        "label": "9 am",
        "clock": "9:00 am"
       },
       {
        "hour": 10,
-       "precip": 18,
+       "precip": 45,
        "label": null,
        "clock": "10:00 am"
       },
       {
        "hour": 11,
-       "precip": 18,
+       "precip": 45,
        "label": null,
        "clock": "11:00 am"
       },
       {
        "hour": 12,
-       "precip": 17,
+       "precip": 42,
        "label": "12 pm",
        "clock": "12:00 pm"
       },
       {
        "hour": 13,
-       "precip": 16,
+       "precip": 39,
        "label": null,
        "clock": "1:00 pm"
       },
       {
        "hour": 14,
-       "precip": 16,
+       "precip": 38,
        "label": null,
        "clock": "2:00 pm"
       },
       {
        "hour": 15,
-       "precip": 17,
+       "precip": 37,
        "label": "3 pm",
        "clock": "3:00 pm"
       },
       {
        "hour": 16,
-       "precip": 18,
+       "precip": 35,
        "label": null,
        "clock": "4:00 pm"
       },
       {
        "hour": 17,
-       "precip": 19,
+       "precip": 31,
        "label": null,
        "clock": "5:00 pm"
       },
       {
        "hour": 18,
-       "precip": 19,
+       "precip": 26,
        "label": "6 pm",
        "clock": "6:00 pm"
       },
       {
        "hour": 19,
-       "precip": 22,
+       "precip": 24,
        "label": null,
        "clock": "7:00 pm"
       },
       {
        "hour": 20,
-       "precip": 28,
+       "precip": 25,
        "label": null,
        "clock": "8:00 pm"
       },
       {
        "hour": 21,
-       "precip": 35,
+       "precip": 28,
        "label": "9 pm",
        "clock": "9:00 pm"
       },
       {
        "hour": 22,
-       "precip": 43,
+       "precip": 33,
        "label": null,
        "clock": "10:00 pm"
       },
       {
        "hour": 23,
-       "precip": 50,
+       "precip": 40,
        "label": "11 pm",
        "clock": "11:00 pm"
       }
      ],
-     "max_precip": 50,
-     "peak_time": "11:00 pm",
-     "color": "#3c89b6"
+     "max_precip": 45,
+     "peak_time": "10:00 am",
+     "color": "#3b83af"
     },
-    "rain_peak_time": "11:00 pm"
+    "rain_peak_time": "10:00 am"
+   },
+   {
+    "date": "2026-12-30",
+    "label": "In 2 Days",
+    "high": 8,
+    "low": 6,
+    "rain_chance": 68,
+    "wind_max": 22,
+    "code": 63,
+    "condition": "Rain",
+    "icon": "🌧️",
+    "color": "#4682B4",
+    "high_color": "#96cdc7",
+    "low_color": "#6dcaed",
+    "rain_color": "#3d9ed1",
+    "rain_progress": 0.68,
+    "rain_timeline": {
+     "points": [
+      {
+       "hour": 0,
+       "precip": 49,
+       "label": "12 am",
+       "clock": "12:00 am"
+      },
+      {
+       "hour": 1,
+       "precip": 55,
+       "label": null,
+       "clock": "1:00 am"
+      },
+      {
+       "hour": 2,
+       "precip": 54,
+       "label": null,
+       "clock": "2:00 am"
+      },
+      {
+       "hour": 3,
+       "precip": 49,
+       "label": null,
+       "clock": "3:00 am"
+      },
+      {
+       "hour": 4,
+       "precip": 47,
+       "label": null,
+       "clock": "4:00 am"
+      },
+      {
+       "hour": 5,
+       "precip": 53,
+       "label": null,
+       "clock": "5:00 am"
+      },
+      {
+       "hour": 6,
+       "precip": 61,
+       "label": null,
+       "clock": "6:00 am"
+      },
+      {
+       "hour": 7,
+       "precip": 67,
+       "label": null,
+       "clock": "7:00 am"
+      },
+      {
+       "hour": 8,
+       "precip": 68,
+       "label": null,
+       "clock": "8:00 am"
+      },
+      {
+       "hour": 9,
+       "precip": 65,
+       "label": "9 am",
+       "clock": "9:00 am"
+      },
+      {
+       "hour": 10,
+       "precip": 61,
+       "label": null,
+       "clock": "10:00 am"
+      },
+      {
+       "hour": 11,
+       "precip": 53,
+       "label": null,
+       "clock": "11:00 am"
+      },
+      {
+       "hour": 12,
+       "precip": 43,
+       "label": "12 pm",
+       "clock": "12:00 pm"
+      },
+      {
+       "hour": 13,
+       "precip": 37,
+       "label": null,
+       "clock": "1:00 pm"
+      },
+      {
+       "hour": 14,
+       "precip": 39,
+       "label": null,
+       "clock": "2:00 pm"
+      },
+      {
+       "hour": 15,
+       "precip": 44,
+       "label": "3 pm",
+       "clock": "3:00 pm"
+      },
+      {
+       "hour": 16,
+       "precip": 47,
+       "label": null,
+       "clock": "4:00 pm"
+      },
+      {
+       "hour": 17,
+       "precip": 42,
+       "label": null,
+       "clock": "5:00 pm"
+      },
+      {
+       "hour": 18,
+       "precip": 34,
+       "label": "6 pm",
+       "clock": "6:00 pm"
+      },
+      {
+       "hour": 19,
+       "precip": 29,
+       "label": null,
+       "clock": "7:00 pm"
+      },
+      {
+       "hour": 20,
+       "precip": 29,
+       "label": null,
+       "clock": "8:00 pm"
+      },
+      {
+       "hour": 21,
+       "precip": 32,
+       "label": "9 pm",
+       "clock": "9:00 pm"
+      },
+      {
+       "hour": 22,
+       "precip": 33,
+       "label": null,
+       "clock": "10:00 pm"
+      },
+      {
+       "hour": 23,
+       "precip": 30,
+       "label": "11 pm",
+       "clock": "11:00 pm"
+      }
+     ],
+     "max_precip": 68,
+     "peak_time": "8:00 am",
+     "color": "#3d9ed1"
+    },
+    "rain_peak_time": "8:00 am"
    }
   ],
   "morning": {
    "temp": 7,
-   "feels_like": 2,
-   "precip": 100,
-   "wind": 29,
-   "wind_dir": 266,
-   "wind_color": "#db5d68",
+   "feels_like": 4,
+   "precip": 46,
+   "wind": 26,
+   "wind_dir": 257,
+   "wind_color": "#cf4f73",
    "color": "#4682B4",
-   "condition": "Drizzle",
+   "condition": "Light Drizzle",
    "icon": "🌦️",
-   "code": 53
+   "code": 51
   },
   "afternoon": {
    "temp": 7,
    "feels_like": 2,
-   "precip": 21,
-   "wind": 23,
-   "wind_dir": 243,
-   "wind_color": "#bf3b82",
+   "precip": 9,
+   "wind": 32,
+   "wind_dir": 280,
+   "wind_color": "#e48255",
    "color": "#87CEEB",
    "condition": "Overcast",
    "icon": "☁️",
@@ -616,20 +616,20 @@
   },
   "evening": {
    "temp": 6,
-   "feels_like": 1,
-   "precip": 44,
-   "wind": 22,
-   "wind_dir": 229,
-   "wind_color": "#bb3687",
+   "feels_like": 0,
+   "precip": 3,
+   "wind": 31,
+   "wind_dir": 278,
+   "wind_color": "#e3775a",
    "color": "#87CEEB",
-   "condition": "Overcast",
-   "icon": "☁️",
-   "code": 3
+   "condition": "Partly Cloudy",
+   "icon": "⛅️",
+   "code": 1
   },
   "sunrise": "8:39 am",
-  "sunset": "3:42 pm",
+  "sunset": "3:43 pm",
   "daily_precip": 100,
-  "rain_peak_time": "7:00 am"
+  "rain_peak_time": "6:00 am"
  },
  "stocks": {
   "S&P": {
@@ -776,131 +776,131 @@
  },
  "copenhagen": [
   {
-   "headline": "Pope Leo AI awakening: Calls for global wake-up to AI risks and Gaza suffering in Christmas message from St. Peter’s Basilica.",
-   "ai_summary": "Pope Leo AI awakening: Calls for global wake-up to AI risks and Gaza suffering in Christmas message from St. Peter’s Basilica.",
+   "headline": "Illegal fireworks reports surge. Police across Denmark are receiving a large number of reports of fireworks being set off illegally in the days before New Year’s Eve.",
+   "ai_summary": "Illegal fireworks reports surge. Police across Denmark are receiving a large number of reports of fireworks being set off illegally in the days before New Year’s Eve.",
+   "link": "https://cphpost.dk/2026-12-27/news/round-up/police-receive-many-reports-of-illegal-fireworks/",
+   "source": "The Copenhagen Post"
+  },
+  {
+   "headline": "Christmas gifts exchange rules. Around one in four Danes will exchange gifts this year, with consumer rights depending on whether the present was bought online or in a physical store.",
+   "ai_summary": "Christmas gifts exchange rules. Around one in four Danes will exchange gifts this year, with consumer rights depending on whether the present was bought online or in a physical store.",
+   "link": "https://cphpost.dk/2026-12-27/news/round-up/exchanging-christmas-gifts-in-denmark-here-is-what-you-need-to-know/",
+   "source": "The Copenhagen Post"
+  },
+  {
+   "headline": "Grocery prices continue falling. Danish grocery prices have now been lower than the previous year for six consecutive months, the first time in more than a decade.",
+   "ai_summary": "Grocery prices continue falling. Danish grocery prices have now been lower than the previous year for six consecutive months, the first time in more than a decade.",
+   "link": "https://cphpost.dk/2026-12-27/news/round-up/grocery-prices-have-fallen-over-the-past-six-months/",
+   "source": "The Copenhagen Post"
+  },
+  {
+   "headline": "Pope Leo urges AI awakening. In his Christmas message, Pope Leo called on the world to wake up to the dangers of artificial intelligence and the suffering in Gaza.",
+   "ai_summary": "Pope Leo urges AI awakening. In his Christmas message, Pope Leo called on the world to wake up to the dangers of artificial intelligence and the suffering in Gaza.",
    "link": "https://cphpost.dk/2026-12-26/global/pope-leo-demands-global-awakening-to-ai/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Russian warplane Finnish breach: Suspected violation of Finnish airspace over Gulf of Finland triggers immediate investigation.",
-   "ai_summary": "Russian warplane Finnish breach: Suspected violation of Finnish airspace over Gulf of Finland triggers immediate investigation.",
+   "headline": "Russian plane suspected in breach. A Russian military aircraft is suspected of violating Finnish airspace over the Gulf of Finland on Friday evening.",
+   "ai_summary": "Russian plane suspected in breach. A Russian military aircraft is suspected of violating Finnish airspace over the Gulf of Finland on Friday evening.",
    "link": "https://cphpost.dk/2026-12-26/global/russian-warplane-suspected-of-finnish-airspace-breach/",
    "source": "The Copenhagen Post"
   },
   {
-   "headline": "Finland downs Russian missile: Finnish jet shot down armed Russian missile; President Stubb says it was not a deliberate attack.",
-   "ai_summary": "Finland downs Russian missile: Finnish jet shot down armed Russian missile; President Stubb says it was not a deliberate attack.",
+   "headline": "Downed object was Russian missile. Finland says the object shot down by a fighter jet on Wednesday was likely a Russian missile carrying explosives.",
+   "ai_summary": "Downed object was Russian missile. Finland says the object shot down by a fighter jet on Wednesday was likely a Russian missile carrying explosives.",
    "link": "https://cphpost.dk/2026-12-26/global/finland-downed-object-was-likely-a-russian-missile/",
-   "source": "The Copenhagen Post"
-  },
-  {
-   "headline": "Denmark citizenship fraud cases: 18 suspected fraud cases reported to police since 2022; six have already lost citizenship.",
-   "ai_summary": "Denmark citizenship fraud cases: 18 suspected fraud cases reported to police since 2022; six have already lost citizenship.",
-   "link": "https://cphpost.dk/2026-12-26/news/round-up/denmark-reports-18-suspected-cases-of-citizenship-fraud/",
-   "source": "The Copenhagen Post"
-  },
-  {
-   "headline": "Denmark ready for Russian missile: Defence Minister confirms Denmark can detect and shoot down explosive missiles with F-35 jets on standby.",
-   "ai_summary": "Denmark ready for Russian missile: Defence Minister confirms Denmark can detect and shoot down explosive missiles with F-35 jets on standby.",
-   "link": "https://cphpost.dk/2026-12-26/news/round-up/minister-denmark-could-also-handle-a-russian-missile/",
-   "source": "The Copenhagen Post"
-  },
-  {
-   "headline": "Electric car Christmas tips: Six practical tips to avoid charging queues during busy holiday travel period.",
-   "ai_summary": "Electric car Christmas tips: Six practical tips to avoid charging queues during busy holiday travel period.",
-   "link": "https://cphpost.dk/2026-12-26/news/round-up/driving-an-electric-car-this-holiday-six-tips-to-avoid-charging-queues/",
    "source": "The Copenhagen Post"
   }
  ],
  "south_africa": [],
  "scripture": {
-  "text": "Whoever is slack in his work is a brother to him who destroys.",
-  "focus": "Proverbs 18:9",
-  "ref": "Proverbs 18:9",
-  "book": "Proverbs",
+  "text": "The sun rises, and the sun goes down, and hastens to the place where it rises.",
+  "focus": "Ecclesiastes 1:5",
+  "ref": "Ecclesiastes 1:5",
+  "book": "Ecclesiastes",
   "translation": "Esv",
   "translation_label": "English Standard Version",
   "source": {
    "name": "English Standard Version",
    "url": "https://www.esv.org/"
   },
-  "link": "https://www.biblegateway.com/passage/?search=Proverbs%2018%3A9&version=ESV"
+  "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%201%3A5&version=ESV"
  },
  "x_trending": {
   "topics": [
    {
-    "name": "J.K. Rowling Gives Top Ratings to New HBO Harry Potter Premiere",
-    "headline": "J.K. Rowling Gives Top Ratings to New HBO Harry Potter Premiere",
+    "name": "J.K. Rowling Praises New Harry Potter Series and Snape Casting",
+    "headline": "J.K. Rowling Praises New Harry Potter Series and Snape Casting",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "J.K. Rowling Gives Top",
-    "post_count": "621K posts",
+    "search_term": "J.K. Rowling Praises New",
+    "post_count": "1M posts",
     "category": "Entertainment",
     "category_style": "--kw-bg: #3b545a; --kw-border: #4f6f77; --kw-text: #e0f3f6;",
     "trending_since": null,
-    "link": "https://x.com/search?q=J.K.%20Rowling%20Gives%20Top&src=typed_query",
+    "link": "https://x.com/search?q=J.K.%20Rowling%20Praises%20New&src=typed_query",
     "source": "Entertainment"
    },
    {
-    "name": "Elon Musk's Quick Reply to Nikita Bier's Amber Heard Meme Goes Wild",
-    "headline": "Elon Musk's Quick Reply to Nikita Bier's Amber Heard Meme Goes Wild",
+    "name": "Elon Musk Gifts SpaceX Shares to Millions of Trump Accounts for Kids",
+    "headline": "Elon Musk Gifts SpaceX Shares to Millions of Trump Accounts for Kids",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "s Quick Reply to Nikita Bier",
-    "post_count": "1.4K posts",
-    "category": "Other",
+    "search_term": "Elon Musk Gifts SpaceX",
+    "post_count": "155K posts",
+    "category": "News",
+    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
+    "trending_since": null,
+    "link": "https://x.com/search?q=Elon%20Musk%20Gifts%20SpaceX&src=typed_query",
+    "source": "News"
+   },
+   {
+    "name": "AI Creator Turns Bible into 3.5-Hour Anime Film on Christmas",
+    "headline": "AI Creator Turns Bible into 3.5-Hour Anime Film on Christmas",
+    "summary": "",
+    "why": "",
+    "sentiment": null,
+    "accounts": [],
+    "search_term": "AI Creator Turns Bible",
+    "post_count": "88K posts",
+    "category": "Entertainment",
     "category_style": "--kw-bg: #3b545a; --kw-border: #4f6f77; --kw-text: #e0f3f6;",
     "trending_since": null,
-    "link": "https://x.com/search?q=s%20Quick%20Reply%20to%20Nikita%20Bier&src=typed_query",
-    "source": "Other"
+    "link": "https://x.com/search?q=AI%20Creator%20Turns%20Bible&src=typed_query",
+    "source": "Entertainment"
    },
    {
-    "name": "SpaceX Shares Spark Mixed Reactions in Trump Accounts for Kids",
-    "headline": "SpaceX Shares Spark Mixed Reactions in Trump Accounts for Kids",
+    "name": "Grok 1.8T Tops Chip Design Tasks with Custom C/C++ Stack",
+    "headline": "Grok 1.8T Tops Chip Design Tasks with Custom C/C++ Stack",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "SpaceX Shares Spark Mixed",
-    "post_count": "149K posts",
+    "search_term": "Grok 1.8T Tops Chip",
+    "post_count": "7.6K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=SpaceX%20Shares%20Spark%20Mixed&src=typed_query",
+    "link": "https://x.com/search?q=Grok%201.8T%20Tops%20Chip&src=typed_query",
     "source": "News"
    },
    {
-    "name": "Trump Immigration Raids Cut Rents but Vacate Apartments in Major Cities",
-    "headline": "Trump Immigration Raids Cut Rents but Vacate Apartments in Major Cities",
+    "name": "Katherine Maher's 2021 TED Quote on Truth Draws Renewed Backlash",
+    "headline": "Katherine Maher's 2021 TED Quote on Truth Draws Renewed Backlash",
     "summary": "",
     "why": "",
     "sentiment": null,
     "accounts": [],
-    "search_term": "Trump Immigration Raids Cut",
-    "post_count": "74K posts",
+    "search_term": "Katherine Maher's 2021 TED",
+    "post_count": "6K posts",
     "category": "News",
     "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
     "trending_since": null,
-    "link": "https://x.com/search?q=Trump%20Immigration%20Raids%20Cut&src=typed_query",
-    "source": "News"
-   },
-   {
-    "name": "SpaceX Starship Achieves First Double Booster and Ship Catch",
-    "headline": "SpaceX Starship Achieves First Double Booster and Ship Catch",
-    "summary": "",
-    "why": "",
-    "sentiment": null,
-    "accounts": [],
-    "search_term": "SpaceX Starship Achieves First",
-    "post_count": "49K posts",
-    "category": "News",
-    "category_style": "--kw-bg: #294f3a; --kw-border: #3b6b4c; --kw-text: #d9f4e2;",
-    "trending_since": null,
-    "link": "https://x.com/search?q=SpaceX%20Starship%20Achieves%20First&src=typed_query",
+    "link": "https://x.com/search?q=Katherine%20Maher%27s%202021%20TED&src=typed_query",
     "source": "News"
    }
   ],

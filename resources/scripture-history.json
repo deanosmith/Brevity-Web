@@ -89,20 +89,21 @@
     "Proverbs 10:20",
     "Ecclesiastes 7:8",
     "Proverbs 30:27",
-    "Proverbs 18:9"
+    "Proverbs 18:9",
+    "Ecclesiastes 1:5"
   ],
   "current": {
-    "date": "2026-12-27",
-    "text": "Whoever is slack in his work is a brother to him who destroys.",
-    "focus": "Proverbs 18:9",
-    "ref": "Proverbs 18:9",
-    "book": "Proverbs",
+    "date": "2026-12-28",
+    "text": "The sun rises, and the sun goes down, and hastens to the place where it rises.",
+    "focus": "Ecclesiastes 1:5",
+    "ref": "Ecclesiastes 1:5",
+    "book": "Ecclesiastes",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2018%3A9&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%201%3A5&version=ESV"
   }
 }
