@@ -90,13 +90,14 @@
     "Ecclesiastes 7:8",
     "Proverbs 30:27",
     "Proverbs 18:9",
-    "Ecclesiastes 1:5"
+    "Ecclesiastes 1:5",
+    "Ecclesiastes 2:3"
   ],
   "current": {
-    "date": "2026-12-28",
-    "text": "The sun rises, and the sun goes down, and hastens to the place where it rises.",
-    "focus": "Ecclesiastes 1:5",
-    "ref": "Ecclesiastes 1:5",
+    "date": "2026-12-29",
+    "text": "I searched with my heart how to cheer my body with wine—my heart still guiding me with wisdom—and how to lay hold on folly, till I might see what was good for the children of man to do under heaven during the few days of their life.",
+    "focus": "Ecclesiastes 2:3",
+    "ref": "Ecclesiastes 2:3",
     "book": "Ecclesiastes",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -104,6 +105,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%201%3A5&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%202%3A3&version=ESV"
   }
 }
