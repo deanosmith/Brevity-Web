@@ -91,20 +91,21 @@
     "Proverbs 30:27",
     "Proverbs 18:9",
     "Ecclesiastes 1:5",
-    "Ecclesiastes 2:3"
+    "Ecclesiastes 2:3",
+    "Proverbs 12:1"
   ],
   "current": {
-    "date": "2026-12-29",
-    "text": "I searched with my heart how to cheer my body with wine—my heart still guiding me with wisdom—and how to lay hold on folly, till I might see what was good for the children of man to do under heaven during the few days of their life.",
-    "focus": "Ecclesiastes 2:3",
-    "ref": "Ecclesiastes 2:3",
-    "book": "Ecclesiastes",
+    "date": "2026-12-30",
+    "text": "Whoever loves discipline loves knowledge, but he who hates reproof is stupid.",
+    "focus": "Proverbs 12:1",
+    "ref": "Proverbs 12:1",
+    "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%202%3A3&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2012%3A1&version=ESV"
   }
 }
