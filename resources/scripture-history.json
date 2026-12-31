@@ -92,20 +92,21 @@
     "Proverbs 18:9",
     "Ecclesiastes 1:5",
     "Ecclesiastes 2:3",
-    "Proverbs 12:1"
+    "Proverbs 12:1",
+    "Ecclesiastes 5:14"
   ],
   "current": {
-    "date": "2026-12-30",
-    "text": "Whoever loves discipline loves knowledge, but he who hates reproof is stupid.",
-    "focus": "Proverbs 12:1",
-    "ref": "Proverbs 12:1",
-    "book": "Proverbs",
+    "date": "2026-12-31",
+    "text": "and those riches were lost in a bad venture. And he is father of a son, but he has nothing in his hand.",
+    "focus": "Ecclesiastes 5:14",
+    "ref": "Ecclesiastes 5:14",
+    "book": "Ecclesiastes",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2012%3A1&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%205%3A14&version=ESV"
   }
 }
