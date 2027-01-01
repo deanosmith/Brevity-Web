@@ -93,20 +93,21 @@
     "Ecclesiastes 1:5",
     "Ecclesiastes 2:3",
     "Proverbs 12:1",
-    "Ecclesiastes 5:14"
+    "Ecclesiastes 5:14",
+    "Proverbs 1:20"
   ],
   "current": {
-    "date": "2026-12-31",
-    "text": "and those riches were lost in a bad venture. And he is father of a son, but he has nothing in his hand.",
-    "focus": "Ecclesiastes 5:14",
-    "ref": "Ecclesiastes 5:14",
-    "book": "Ecclesiastes",
+    "date": "2027-01-01",
+    "text": "Wisdom cries aloud in the street, in the markets she raises her voice;",
+    "focus": "Proverbs 1:20",
+    "ref": "Proverbs 1:20",
+    "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
     "source": {
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Ecclesiastes%205%3A14&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%201%3A20&version=ESV"
   }
 }
