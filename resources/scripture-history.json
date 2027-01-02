@@ -94,13 +94,14 @@
     "Ecclesiastes 2:3",
     "Proverbs 12:1",
     "Ecclesiastes 5:14",
-    "Proverbs 1:20"
+    "Proverbs 1:20",
+    "Proverbs 20:21"
   ],
   "current": {
-    "date": "2027-01-01",
-    "text": "Wisdom cries aloud in the street, in the markets she raises her voice;",
-    "focus": "Proverbs 1:20",
-    "ref": "Proverbs 1:20",
+    "date": "2027-01-02",
+    "text": "An inheritance gained hastily in the beginning will not be blessed in the end.",
+    "focus": "Proverbs 20:21",
+    "ref": "Proverbs 20:21",
     "book": "Proverbs",
     "translation": "Esv",
     "translation_label": "English Standard Version",
@@ -108,6 +109,6 @@
       "name": "English Standard Version",
       "url": "https://www.esv.org/"
     },
-    "link": "https://www.biblegateway.com/passage/?search=Proverbs%201%3A20&version=ESV"
+    "link": "https://www.biblegateway.com/passage/?search=Proverbs%2020%3A21&version=ESV"
   }
 }
